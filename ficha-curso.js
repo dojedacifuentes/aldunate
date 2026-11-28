@@ -11,7 +11,7 @@ function abrirFicha(k, desde) {
   <div class="ficha-velo" id="ficha" role="dialog" aria-modal="true" aria-labelledby="ficha-t" style="--c:${COLORES[k]}">
     <article class="ficha">
       <div class="ficha-img"><img src="img/tarjetas/curso-${k + 1}-800.webp" alt="" decoding="async">
-        <div class="ficha-sobre"><span class="ficha-eti mono">Curso ${k + 1} · 4 módulos · 20 min</span><h2 id="ficha-t">${titulo}</h2></div></div>
+        <div class="ficha-sobre"><span class="ficha-eti mono">Curso ${k + 1} · 4 módulos · ${LECCION.cursoReal(k) ? 'unas 3 horas' : '20 min'}</span><h2 id="ficha-t">${titulo}</h2></div></div>
       <button class="ficha-cerrar" aria-label="Cerrar">×</button>
       <div class="ficha-cuerpo">
         <p class="ficha-desc">${DESCRIPCIONES[k]}</p>

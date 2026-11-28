@@ -21,7 +21,11 @@ inspira en el archivo de la comunidad de Figma «Dashboard Instituto UIN»; el c
 - Modo claro «Marfil y burdeos» (otras paletas con `?paleta=vino|tinta|noche|blanco`) y oscuro.
 - Sitio estático sin dependencias: `index.html`, `app.js`, `efectos.js`, `eva-ui.js`/`.css`, `recursos.js`,
   `laboratorio.js`/`.css`, `vitrinas.css` y `escudo.js`.
-- Es una **maqueta**: cursos, videocápsulas, guías, novedades y la sección docente son de muestra. Sólo se enlazan
+- Es una **maqueta**: los cursos (salvo el 4), videocápsulas, guías, novedades y la sección docente son de muestra.
+- **Curso 4 «Investigación jurídica con IA»** tiene contenido real: sus cuatro módulos (4.1 a 4.4) muestran la presentación de
+  EVA con semáforo, la lectura, la práctica y la autoevaluación (`curso-investigacion.js`, `leccion.js`, `leccion.css`;
+  avance en `panel:lecciones`). Viene de las lecciones c3-u1 a c3-u4 de eva.derecho. Datos que cambian (vigencia de la
+  Ley 21.719, rol 18734-2022, base de Charlotin): revisarlos antes de cada publicación; última revisión, 27-11-2026. Sólo se enlazan
   sitios ya publicados (de EVA y fuentes oficiales, revisados el 28-10-2026). Los textos jurídicos están pendientes de revisión.
 - El escudo aparece siempre completo. Es una reconstrucción del archivo publicado por la Facultad; su uso está pendiente
   de autorización de la Escuela.

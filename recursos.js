@@ -154,11 +154,11 @@ function vistaCatalogo() {
     const pct = Math.round(totalCurso(k) / 16 * 100), listo = modulosListos(k) === 4;
     return `<a class="caja tarjeta" href="#cursos/${k + 1}" data-texto="${sinTildes(t + ' ' + DESCRIPCIONES[k] + ' ' + CURSOS[k][1].join(' '))}">
       ${portada(k, COLORES[k], String(k + 1).padStart(2, '0'), MOTIVOS[k], `curso-${k + 1}`)}
-      <div class="t-cuerpo"><span class="t-eti">Curso ${k + 1} · 4 módulos · 20 min</span><h2>${t}</h2><p>${DESCRIPCIONES[k]}</p>
+      <div class="t-cuerpo"><span class="t-eti">Curso ${k + 1} · 4 módulos · ${LECCION.cursoReal(k) ? 'unas 3 horas' : '20 min'}</span><h2>${t}</h2><p>${DESCRIPCIONES[k]}</p>
         <div class="t-pie"><span class="pista"><b style="width:${pct}%;background:${COLORES[k]}"></b></span><span class="mono">${listo ? 'Terminado ✓' : pct ? pct + ' %' : 'Sin empezar'}</span></div></div>
     </a>`;
   }).join('')}</div>
-  <p class="muestra" style="margin-top:16px">CURSOS DE MUESTRA · CONTENIDO EN PREPARACIÓN</p>`;
+  <p class="muestra" style="margin-top:16px">EL CURSO 4 TIENE CONTENIDO REAL · LOS DEMÁS SON DE MUESTRA · REVISIÓN JURÍDICA PENDIENTE</p>`;
 }
 function alMontarCatalogo() {
   $('#filtro-cat').addEventListener('input', (e) => {

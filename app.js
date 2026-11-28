@@ -142,6 +142,10 @@ const demo = location.search.includes('demo'), simulaNuevo = location.search.inc
 let avance = {};
 try { if (!simulaNuevo) avance = JSON.parse(localStorage.getItem('panel:avance')) || {}; } catch {}
 if (demo) avance = AVANCE_DEMO;
+// Los módulos con lección real (leccion.js) llevan sus pasos hechos aparte: aquí se copian al avance del panel.
+for (let c = 0; c < CURSOS.length; c++) for (let m = 0; m < 4; m++) {
+  if (LECCION.hay(c, m)) { avance[c] = avance[c] || [0, 0, 0, 0]; avance[c][m] = LECCION.pasos(c, m); }
+}
 const guardar = () => { if (demo || simulaNuevo) return; try { localStorage.setItem('panel:avance', JSON.stringify(avance)); } catch {} };
 const hechas = (c, m) => (avance[c] || [])[m] || 0;
 const totalCurso = (c) => [0, 1, 2, 3].reduce((s, m) => s + hechas(c, m), 0);
@@ -532,6 +536,8 @@ function sesionesDe(c, m) {
 }
 function vistaCursos() {
   const [titulo, mods] = CURSOS[cursoActual];
+  // Un módulo con lección real (leccion.js) muestra sus cuatro sesiones en vez de las tres de muestra.
+  const real = LECCION.hay(cursoActual, moduloActual);
   const pct = Math.round(totalCurso(cursoActual) / 16 * 100);
   const ses = sesionesDe(cursoActual, moduloActual);
   return `
@@ -549,7 +555,7 @@ function vistaCursos() {
   <div class="curso">
     <div>
       <div class="mods" role="tablist">${mods.map((t, m) => `<button role="tab" data-m="${m}" aria-selected="${m === moduloActual}" title="${t}">Módulo ${m + 1}<span class="hecho">${hechas(cursoActual, m) === 4 ? '✓' : ''}</span></button>`).join('')}</div>
-      <div class="sesiones">${ses.map(([t, obj, como], k) => `
+      <div class="sesiones">${real ? LECCION.sesiones(cursoActual, moduloActual) : ses.map(([t, obj, como], k) => `
         <article class="sesion${k === 0 ? ' abierta' : ''}">
           <button aria-expanded="${k === 0}"><span class="nro">${cursoActual + 1}.${moduloActual + 1}.${k + 1}</span>Sesión ${k + 1}: ${t}<span class="ch">${I(IC.abajo, 18)}</span></button>
           <div class="cuerpo"><div><div class="in">
@@ -580,6 +586,32 @@ function ladoActividad() {
   return `<p style="margin:0 0 12px;font-size:14px;color:var(--texto-2)">Módulo ${cursoActual + 1}.${moduloActual + 1}: ${h} de 4 pasos.</p>
     <ul class="checks">${TAREAS.map((t, k) => `<li><label><input type="checkbox" data-k="${k}" ${k < h ? 'checked' : ''}><span>${t}<small>${['Sesión 1', 'Sesión 2', 'Sesión 2', 'Sesión 3'][k]}</small></span></label></li>`).join('')}</ul>`;
 }
+// Deja en n los pasos hechos del módulo en pantalla (lo llama leccion.js): avance, barra, marca del módulo y, si se
+// completó, el mismo festejo que al marcar la cuarta casilla de un módulo de muestra.
+function registrarPasos(n, origen) {
+  const antes = hechas(cursoActual, moduloActual);
+  avance[cursoActual] = avance[cursoActual] || [0, 0, 0, 0];
+  avance[cursoActual][moduloActual] = n; guardar();
+  const pct = Math.round(totalCurso(cursoActual) / 16 * 100);
+  const b = $('#barra-curso'); if (b) { b.style.width = Math.max(pct, 4) + '%'; b.textContent = pct + '%'; }
+  const marca = $(`.mods button[data-m="${moduloActual}"] .hecho`); if (marca) marca.textContent = n === 4 ? '✓' : '';
+  if (n === 4 && antes < 4) {
+    const r = origen.getBoundingClientRect();
+    EF.cruces(r.left + r.width / 2, r.top + r.height / 2);
+    if (marca) EF.brotar(marca);
+    if (modulosListos(cursoActual) === 4) {
+      const cursos = CURSOS.filter((_, k) => modulosListos(k) === 4).length, c = cursoActual;
+      EF.sonar('curso'); EF.vibrar([14, 60, 14, 60, 40]);
+      terminados[c] = fechaLocal(new Date()); guardarTerminados();
+      EF.aviso({ titulo: `Curso ${c + 1} terminado`, texto: `${CURSOS[c][0]}. Llevas ${cursos} de 8 cursos.`, icono: isotipo(), grande: true,
+        accion: { texto: 'Ver constancia', al: () => constancia(c) } });
+    } else {
+      const listos = CURSOS.reduce((t, _, k) => t + modulosListos(k), 0);
+      EF.sonar('modulo'); EF.vibrar([12, 50, 20]);
+      EF.aviso({ titulo: `Módulo ${cursoActual + 1}.${moduloActual + 1} terminado`, texto: `Llevas ${listos} de 32 módulos.`, icono: isotipo({ brillo: false }) });
+    }
+  } else if (n > antes) { EF.sonar('marca'); EF.vibrar(8); }
+}
 function alMontarCursos() {
   const abrir = $('#abrir-cursos'), lista = $('#lista-cursos');
   abrir.addEventListener('click', (e) => { e.stopPropagation(); lista.hidden = !lista.hidden; abrir.setAttribute('aria-expanded', String(!lista.hidden)); });
@@ -599,7 +631,9 @@ function alMontarCursos() {
   const mostrar = (p) => {
     pest.querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.p === p)));
     rayaPestanas(pest);
-    cont.innerHTML = p === 'mat' ? ladoMateriales() : ladoActividad();
+    const real = LECCION.hay(cursoActual, moduloActual);
+    cont.innerHTML = real ? (p === 'mat' ? LECCION.materiales(cursoActual, moduloActual) : LECCION.actividad(cursoActual, moduloActual))
+      : p === 'mat' ? ladoMateriales() : ladoActividad();
   };
   pest.addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b || b.getAttribute('aria-selected') === 'true') return;
@@ -637,6 +671,7 @@ function alMontarCursos() {
     } else if (n > antes) { EF.sonar('marca'); EF.vibrar(8); } else EF.sonar('desmarca');
   });
   mostrar(location.search.includes('actividad') ? 'act' : 'mat');
+  if (LECCION.hay(cursoActual, moduloActual)) LECCION.montar(cursoActual, moduloActual);
   $('.barra-herr').addEventListener('click', (e) => { if (e.target.closest('#ver-constancia')) constancia(cursoActual); });
   // «Buscar en el curso»: deja a la vista sólo las sesiones que nombran lo buscado.
   $('#buscar-curso').addEventListener('input', (e) => {
