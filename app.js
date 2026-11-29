@@ -537,7 +537,7 @@ function sesionesDe(c, m) {
 // Módulos que son una presentación aparte (carpeta curso-N/modulo-M, con el motor de curso-1/comun): el panel los abre y
 // muestra su avance, que la presentación deja en «panel:avance» (curso-1/comun/js/curso.js). Clave: «curso-módulo».
 const MODULO_PROPIO = {
-  '0-0': { url: 'curso-1/modulo-1/', dura: '15 a 20 minutos',
+  '0-0': { url: 'curso-1/modulo-1/index.html', dura: '15 a 20 minutos',
     que: 'Distinguir un «sistema de IA» de un programa corriente con la definición a la vista, saber de dónde viene esa definición y cuál de los textos que la usan obliga hoy.',
     como: ['Una presentación de 32 láminas que avanzas a tu ritmo, en el computador o en el teléfono.', 'Preguntas que respondes antes de cada explicación.', 'Una práctica: clasificar cinco programas.', 'Una autoevaluación de cinco preguntas. Sin nota: es para ti.'],
     pasos: ['Llegar a la mitad de las láminas', 'Llegar a la práctica', 'Terminar la práctica', 'Aprobar la autoevaluación (4 de 5)'] },
