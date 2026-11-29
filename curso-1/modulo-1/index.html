@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Las definiciones que usan las leyes · Curso 1 · Módulo 1.1</title>
+<meta name="description" content="Módulo 1.1 del curso «Qué es la IA»: qué tiene que hacer un programa para que una ley lo llame sistema de inteligencia artificial, de dónde viene esa definición y a quién obliga hoy.">
+<meta name="theme-color" content="#03050d">
+<link rel="icon" href="../comun/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../comun/fonts/SpaceGrotesk-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../comun/fonts/SpaceGrotesk-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../comun/css/marca.css">
+<link rel="stylesheet" href="../comun/css/motor.css">
+<link rel="stylesheet" href="../comun/css/experiencias.css">
+<link rel="stylesheet" href="../comun/css/exp-apertura.css">
+<link rel="stylesheet" href="../comun/css/exp-entrena.css">
+<link rel="stylesheet" href="../comun/css/exp-interior.css">
+<link rel="stylesheet" href="../comun/css/curso.css">
+<script src="../comun/js/motor.js" defer></script>
+<script src="../comun/js/experiencias.js" defer></script>
+<script src="../comun/js/exp-apertura.js" defer></script>
+<script src="../comun/js/exp-entrena.js" defer></script>
+<script src="../comun/js/exp-interior.js" defer></script>
+<script src="../comun/js/curso.js" defer></script>
+</head>
+<body>
+<!-- Curso 1 «Qué es la IA», módulo 1.1. Autoinstruible: sin relator, sin reloj y sin voz generada.
+     Motor de láminas: ../comun (el de la clase-1, con la identidad de EVA en css/marca.css y lo propio del curso
+     en css/curso.css y js/curso.js). Contenido: unidad 0.1 de eva.derecho, con los datos verificados el 29-11-2026.
+     Las referencias jurídicas las revisa una persona antes de publicar. -->
+<script type="application/json" id="config-clase">
+{
+  "id": "curso-1-modulo-1",
+  "titulo": "Curso 1 · Módulo 1.1",
+  "curso": 0,
+  "modulo": 0,
+  "umbral": 4
+}
+</script>
+
+<!-- Íconos que pide js/curso.js (para scripts/iconos.py): #i-eye #i-rotate-ccw #i-arrow-right #i-check #i-x #i-circle-check -->
+<a class="salir" href="../../index.html#cursos"><span aria-hidden="true">‹</span> Mis cursos</a>
+
+<main class="deck" id="deck" aria-label="Módulo 1.1: Las definiciones que usan las leyes">
+<div class="escenario" id="escenario">
+
+<!-- 1 · Portada -->
+<section class="slide portada" data-titulo="Las definiciones que usan las leyes" data-parte="Inicio">
+  <img class="fondo-img" src="../comun/img/que-es-la-ia.webp" alt="">
+  <div class="velo-izq"></div>
+  <div class="portada-txt">
+    <p class="kicker anim">Curso 1 · Qué es la IA · Módulo 1.1</p>
+    <h1 class="titulo-xl anim" style="--d:1">Las definiciones que usan las leyes</h1>
+    <p class="lead anim" style="--d:2">Qué tiene que hacer un programa para que una ley lo llame «sistema de inteligencia artificial», y por qué de eso depende quién queda obligado.</p>
+    <div class="portada-meta anim" style="--d:3">
+      <div><p class="meta-et">Duración</p><p class="meta-tx">15 a 20 minutos</p></div>
+      <div><p class="meta-et">Incluye</p><p class="meta-tx">Una práctica y cinco preguntas</p></div>
+    </div>
+    <p class="como anim" style="--d:4"><svg class="i"><use href="#i-mouse-pointer-click"/></svg><span class="solo-compu">Avanza con las flechas del teclado o con los botones de abajo a la derecha.</span><span class="solo-movil">Desliza hacia abajo para avanzar.</span></p>
+    <button type="button" class="btn sec continuar anim" style="--d:5" data-continuar hidden><svg class="i"><use href="#i-play"/></svg><span data-continuar-texto>Continuar donde quedaste</span></button>
+  </div>
+  <img class="logo-portada" src="../comun/img/simbolo.svg" alt="EVA">
+</section>
+
+<!-- 2 · Gancho: tres programas, con apuesta -->
+<section class="slide" data-titulo="Tres programas, una pregunta" data-parte="Inicio">
+  <header class="cab"><p class="kicker anim">Para empezar · Haz tu apuesta en cada tarjeta</p><h1 class="anim" style="--d:1">Tres programas, una pregunta</h1><p class="lead anim" style="--d:2">Imagina tres programas en un estudio jurídico. Los tres son software. ¿Cuáles son «sistemas de inteligencia artificial» ante la ley?</p></header>
+  <div class="grid-3 crece amplias">
+    <article class="card tarjeta-ico anim" style="--d:3"><span class="pipe-ico"><svg class="i"><use href="#i-list-ordered"/></svg></span><h3>Ordena</h3><p>Pone los expedientes por fecha de ingreso, del más antiguo al más nuevo.</p>
+      <div class="apuesta" data-apuesta="ordena" role="group" aria-label="Tu apuesta para el programa que ordena"><button type="button" data-v="ia">Es IA</button><button type="button" data-v="no">No es IA</button></div></article>
+    <article class="card tarjeta-ico anim" style="--d:4"><span class="pipe-ico"><svg class="i"><use href="#i-trending-up"/></svg></span><h3>Recomienda</h3><p>Sugiere a qué casos dedicar más horas, a partir de lo que pasó con casos parecidos.</p>
+      <div class="apuesta" data-apuesta="recomienda" role="group" aria-label="Tu apuesta para el programa que recomienda"><button type="button" data-v="ia">Es IA</button><button type="button" data-v="no">No es IA</button></div></article>
+    <article class="card tarjeta-ico anim" style="--d:5"><span class="pipe-ico"><svg class="i"><use href="#i-pen-line"/></svg></span><h3>Redacta</h3><p>Escribe el borrador de un recurso a partir de lo que le cuentas del caso.</p>
+      <div class="apuesta" data-apuesta="redacta" role="group" aria-label="Tu apuesta para el programa que redacta"><button type="button" data-v="ia">Es IA</button><button type="button" data-v="no">No es IA</button></div></article>
+  </div>
+  <div class="banda anim" style="--d:6"><span class="ico-b"><svg class="i"><use href="#i-bookmark"/></svg></span><p>Todavía no hay respuesta: tu apuesta queda guardada y <b>la vas a comprobar al final del módulo</b>.</p></div>
+</section>
+
+<!-- 3 · Lo que vas a lograr -->
+<section class="slide" data-titulo="Lo que vas a lograr" data-parte="Inicio">
+  <header class="cab"><p class="kicker">En este módulo</p><h1>Primero la definición, después la opinión</h1><p class="lead">De que un programa sea o no «sistema de IA» dependen prohibiciones, deberes de transparencia y multas. Por eso conviene saber qué entra y qué no antes de discutir si está bien.</p></header>
+  <div class="grid-3 crece">
+    <article class="card obj anim" style="--d:1"><span class="ico"><svg class="i"><use href="#i-filter"/></svg></span><p class="num no-pptx" aria-hidden="true">01</p><p class="txt">Distinguir un sistema de IA de un programa corriente, con la definición a la vista.</p></article>
+    <article class="card obj anim" style="--d:2"><span class="ico fra"><svg class="i"><use href="#i-route"/></svg></span><p class="num no-pptx" aria-hidden="true">02</p><p class="txt">Reconocer de dónde viene esa definición y cómo pasó de un texto a otro.</p></article>
+    <article class="card obj anim" style="--d:3"><span class="ico fu"><svg class="i"><use href="#i-badge-check"/></svg></span><p class="num no-pptx" aria-hidden="true">03</p><p class="txt">Saber cuál de esos textos obliga hoy, cuál todavía no y cuál nunca obligó.</p></article>
+  </div>
+</section>
+
+<!-- 4 · Por qué importa en Chile: los 38.477 escritos -->
+<section class="slide" data-titulo="38.477 escritos en menos de tres días" data-parte="Inicio">
+  <figure class="media-der"><img src="../comun/img/la-maquina-de-computo.webp" alt="Pasillo de un centro de datos con cables de luz azul y violeta"></figure>
+  <div class="col ancho-txt">
+    <p class="kicker anim">Chile, julio de 2026</p>
+    <h1 class="anim" style="--d:1">38.477 escritos en menos de tres días</h1>
+    <p class="lead anim" style="--d:2">Entre el sábado 25 y las 11:30 del lunes 27 de julio de 2026, una herramienta automatizada ingresó al menos 38.477 escritos a los tribunales civiles. La cifra es del oficio de los propios jueces, que la describieron como un «agente externo»: un robot.</p>
+    <div class="destacado anim" style="--d:3"><svg class="i"><use href="#i-circle-help"/></svg><p>El pleno de la Corte Suprema pidió un informe técnico sobre cómo ocurrió. La pregunta que instaló la prensa fue otra: <b>¿era inteligencia artificial, o sólo automatización?</b></p></div>
+  </div>
+  <p class="fuente">Fuentes: oficio de los jueces civiles (27-07-2026); Diario Constitucional (28-07-2026). No se conoce el resultado del informe.</p>
+</section>
+
+<!-- 5 · Parte 1 · portadilla animada -->
+<section class="slide seccion" data-titulo="Parte 1 · Qué dice la definición" data-parte="Parte 1 · La definición">
+  <div class="vista-original">
+    <img class="fondo-img tenue" src="../comun/img/aprender-de-ejemplos.webp" alt="">
+    <div class="sec-cont">
+      <p class="sec-num no-pptx anim" aria-hidden="true">01</p>
+      <div class="sec-txt">
+        <p class="kicker anim" style="--d:1">Parte 1 de 3</p>
+        <h1 class="titulo-xl anim" style="--d:2">Qué dice la definición</h1>
+        <p class="lead anim" style="--d:3">¿Qué tiene que hacer un programa para que la ley lo llame IA?</p>
+      </div>
+    </div>
+  </div>
+  <div class="vista-exp" data-exp="apertura">
+    <div class="sec-cont">
+      <p class="sec-num ap-num" aria-hidden="true">01</p>
+      <div class="sec-txt">
+        <p class="kicker ap-kicker">Parte 1 de 3</p>
+        <h1 class="titulo-xl ap-titulo">Qué dice la definición</h1>
+        <p class="ap-pregunta">¿Qué tiene que hacer un programa para que la ley lo llame IA?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Pregunta antes de explicar -->
+<section class="slide" data-titulo="¿Ordenar por fecha es IA?" data-parte="Parte 1 · La definición">
+  <header class="cab"><p class="kicker">Antes de seguir · Elige una respuesta</p><h1>Un programa ordena los expedientes por fecha. ¿Es un sistema de IA para la ley?</h1></header>
+  <article class="card auto crece anim" style="--d:1" data-auto>
+    <div class="opciones">
+      <button type="button" class="opcion"><span class="op-l">A</span><span class="op-t">Sí: decide en qué orden se ven los casos.</span></button>
+      <button type="button" class="opcion" data-correcta><span class="op-l">B</span><span class="op-t">No: aplica una regla que escribió una persona.</span></button>
+      <button type="button" class="opcion"><span class="op-l">C</span><span class="op-t">Depende de qué empresa lo fabricó.</span></button>
+    </div>
+    <div class="respuesta" hidden><p class="veredicto-chip" data-es="la B"></p><p class="explica">Ordenar por fecha es ejecutar una regla escrita por una persona: «si es más antiguo, va primero». El programa no saca nada de los datos por su cuenta. La palabra que marca la diferencia está en la definición que viene ahora.</p></div>
+  </article>
+</section>
+
+<!-- 7 · La definición de la OCDE -->
+<section class="slide" data-titulo="La definición de la OCDE" data-parte="Parte 1 · La definición">
+  <header class="cab"><p class="kicker">Parte 1 · El texto de origen</p><h1>La definición de la OCDE, revisada en 2023</h1></header>
+  <div class="dos-col crece">
+    <figure class="card norma anim" style="--d:1">
+      <blockquote>«Un sistema de IA es un sistema basado en una máquina que, para objetivos explícitos o implícitos, <mark>infiere</mark>, a partir de la entrada que recibe, cómo generar salidas tales como predicciones, contenidos, recomendaciones o decisiones que pueden influir en entornos físicos o virtuales. Los distintos sistemas de IA varían en sus niveles de autonomía y de adaptabilidad después de su despliegue.»</blockquote>
+      <figcaption>Traducción hecha para este curso. El original está en inglés.</figcaption>
+      <button type="button" class="btn sec" data-popup="ocde"><svg class="i"><use href="#i-languages"/></svg>Ver el original</button>
+    </figure>
+    <ul class="datos anim" style="--d:2">
+      <li><svg class="i"><use href="#i-calendar"/></svg><p>La adoptó el Consejo de la OCDE el <b>8 de noviembre de 2023</b>. Revisa una primera versión de 2019.</p></li>
+      <li><svg class="i"><use href="#i-globe"/></svg><p><b>Chile es miembro de la OCDE desde 2010</b>, y su proyecto de ley la cita.</p></li>
+      <li><svg class="i"><use href="#i-info"/></svg><p>Es una <b>recomendación</b>: orienta a los países, pero no obliga a nadie.</p></li>
+    </ul>
+  </div>
+  <p class="fuente">Fuente: OCDE (2024), memorando explicativo de la definición actualizada.</p>
+</section>
+
+<!-- 8 · La definición, explorable -->
+<section class="slide" data-titulo="La definición, por partes" data-parte="Parte 1 · La definición">
+  <header class="cab"><p class="kicker">Parte 1 · Toca cada parte marcada</p><h1>Léela por partes</h1></header>
+  <div class="explora dos-col parejo crece" data-explora>
+    <figure class="card norma anim" style="--d:1">
+      <blockquote>«Un sistema de IA es un <span role="button" tabindex="0" class="frag" data-k="maquina">sistema basado en una máquina</span> que, para <span role="button" tabindex="0" class="frag" data-k="objetivos">objetivos explícitos o implícitos</span>, <span role="button" tabindex="0" class="frag clave" data-k="infiere">infiere</span>, a partir de la entrada que recibe, cómo generar <span role="button" tabindex="0" class="frag" data-k="salidas">salidas tales como predicciones, contenidos, recomendaciones o decisiones</span> que <span role="button" tabindex="0" class="frag" data-k="influir">pueden influir en entornos físicos o virtuales</span>. Los distintos sistemas de IA varían en sus <span role="button" tabindex="0" class="frag" data-k="autonomia">niveles de autonomía y de adaptabilidad</span> después de su despliegue.»</blockquote>
+      <figcaption data-explora-cuenta>Llevas 0 de 6 partes.</figcaption>
+    </figure>
+    <div class="card explora-panel anim" style="--d:2" aria-live="polite">
+      <div class="explora-item" data-k=""><span class="pipe-ico"><svg class="i"><use href="#i-mouse-pointer-click"/></svg></span><h3>Seis partes, seis decisiones</h3><p>Cada trozo marcado deja algo dentro y algo fuera. Tócalos en el orden que quieras: aquí aparece qué significa y un ejemplo de estudio jurídico.</p></div>
+      <div class="explora-item" data-k="maquina" hidden><span class="pipe-ico"><svg class="i"><use href="#i-cpu"/></svg></span><h3>Basado en una máquina</h3><p>Es un programa que corre en un computador. No es una persona ni una organización.</p><p class="ej"><b>Ejemplo:</b> un comité de abogados que reparte los casos no es un sistema de IA, por mucho método que siga.</p></div>
+      <div class="explora-item" data-k="objetivos" hidden><span class="pipe-ico"><svg class="i"><use href="#i-target"/></svg></span><h3>Objetivos explícitos o implícitos</h3><p>Explícitos, si alguien se los dio. Implícitos, si surgieron de los ejemplos con que se entrenó.</p><p class="ej"><b>Ejemplo:</b> «resume este fallo en diez líneas» es explícito. Que el resumen suene a lenguaje forense nadie se lo pidió: lo tomó de los textos que vio.</p></div>
+      <div class="explora-item" data-k="infiere" hidden><span class="pipe-ico"><svg class="i"><use href="#i-sparkles"/></svg></span><h3>Infiere</h3><p>De lo que recibe saca cómo responder. Nadie le escribió esa regla paso a paso. <b>Es la palabra que traza la frontera.</b></p><p class="ej"><b>Ejemplo:</b> el programa que aprendió de miles de sentencias a estimar si un recurso prospera. El que ordena por fecha no infiere: ejecuta.</p></div>
+      <div class="explora-item" data-k="salidas" hidden><span class="pipe-ico"><svg class="i"><use href="#i-file-text"/></svg></span><h3>Genera salidas</h3><p>Cuatro tipos: predicciones, contenidos, recomendaciones y decisiones.</p><p class="ej"><b>Ejemplos:</b> «70 % de probabilidad de acuerdo» (predicción), un borrador de demanda (contenido), «revisa primero este caso» (recomendación), «solicitud rechazada» (decisión).</p></div>
+      <div class="explora-item" data-k="influir" hidden><span class="pipe-ico"><svg class="i"><use href="#i-activity"/></svg></span><h3>Que pueden influir</h3><p>La salida cambia algo fuera del programa, en el mundo físico o en el virtual.</p><p class="ej"><b>Ejemplo:</b> un puntaje que decide qué solicitud se revisa primero influye en una persona, aunque nunca salga de una pantalla.</p></div>
+      <div class="explora-item" data-k="autonomia" hidden><span class="pipe-ico"><svg class="i"><use href="#i-gauge"/></svg></span><h3>Autonomía y adaptabilidad</h3><p>Autonomía: cuánto hace sin intervención humana. Adaptabilidad: si sigue cambiando después de puesto en servicio.</p><p class="ej"><b>Ejemplo:</b> el filtro de correo que mejora cada vez que marcas un mensaje como no deseado se adapta después de instalado.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · Aplica o infiere -->
+<section class="slide" data-titulo="Aplica o infiere" data-parte="Parte 1 · La definición">
+  <div class="cab-media">
+    <header class="cab"><p class="kicker">Parte 1 · La palabra que traza la frontera</p><h1>Un programa aplica. Un sistema de IA infiere.</h1></header>
+    <figure class="media baja hud anim" style="--d:1"><img src="../comun/img/dos-caminos.webp" alt="Dos caminos de luz: uno recto, de rieles azules, y otro violeta que se ramifica desde una nube de puntos"></figure>
+  </div>
+  <div class="grid-2 sino crece">
+    <article class="card no anim" style="--d:1">
+      <div class="sino-cab"><span class="ico fra"><svg class="i"><use href="#i-list-checks"/></svg></span><h2>Aplica</h2></div>
+      <ul class="lista">
+        <li>Sigue <b>reglas que escribió una persona</b>.</li>
+        <li>«Si la fecha es anterior, ponlo primero.»</li>
+        <li>La planilla que calcula intereses con la fórmula que alguien puso en una celda.</li>
+        <li>No saca nada de los datos: ejecuta.</li>
+      </ul>
+    </article>
+    <article class="card si anim" style="--d:2">
+      <div class="sino-cab"><span class="ico"><svg class="i"><use href="#i-sparkles"/></svg></span><h2>Infiere</h2></div>
+      <ul class="lista">
+        <li>Obtiene <b>de los datos</b> cómo responder.</li>
+        <li>Aprendió de miles de casos anteriores a recomendar a cuál dedicar más horas.</li>
+        <li>Nadie le escribió esa regla: la sacó de los ejemplos.</li>
+        <li>Entrega una predicción, un contenido, una recomendación o una decisión.</li>
+      </ul>
+    </article>
+  </div>
+  <div class="banda anim" style="--d:3"><span class="ico-b"><svg class="i"><use href="#i-lightbulb"/></svg></span><p>La pregunta de todo el módulo es una sola: <b>¿infiere de datos, o aplica reglas que escribió una persona?</b></p></div>
+</section>
+
+<!-- Simulador · Dos máquinas -->
+<section class="slide" data-titulo="Pruébalo: dos máquinas" data-parte="Parte 1 · La definición">
+  <header class="cab"><p class="kicker">Pruébalo · Una aplica, la otra infiere</p><h1>Dos máquinas, el mismo estudio</h1></header>
+  <div class="maquinas crece" data-maquinas>
+    <article class="card maq">
+      <div class="maq-cab"><span class="pipe-ico"><svg class="i"><use href="#i-list-checks"/></svg></span><div><h3>La que aplica</h3><p>Tú eliges la regla. Ella la ejecuta.</p></div></div>
+      <div class="maq-reglas" role="group" aria-label="Regla para ordenar"><button type="button" data-regla="fecha" aria-pressed="true">Por fecha</button><button type="button" data-regla="monto" aria-pressed="false">Por monto</button><button type="button" data-regla="rol" aria-pressed="false">Por rol</button></div>
+      <ol class="maq-lista" data-lista></ol>
+      <p class="maq-nota" data-regla-texto>Regla escrita por una persona: «el más antiguo va primero».</p>
+      <p class="maq-nota tenue">Cambia la regla y cambia el orden. El programa no decide nada: obedece.</p>
+    </article>
+    <article class="card maq">
+      <div class="maq-cab"><span class="pipe-ico vio"><svg class="i"><use href="#i-sparkles"/></svg></span><div><h3>La que infiere</h3><p>Nadie le da la regla. Le muestras casos.</p></div></div>
+      <button type="button" class="btn" data-entrenar><svg class="i"><use href="#i-play"/></svg>Mostrarle 14 casos anteriores</button>
+      <figure class="maq-graf">
+        <svg viewBox="0 0 520 132" role="img" aria-label="Casos anteriores según los días de atraso en el pago" data-graf></svg>
+        <figcaption><span class="pt si"></span>Terminó en acuerdo <span class="pt no"></span>No hubo acuerdo <span class="inv">· Casos inventados</span></figcaption>
+      </figure>
+      <label class="maq-nuevo"><span>Caso nuevo: <b data-dias>45</b> días de atraso</span><input type="range" min="0" max="120" value="45" step="1" data-caso disabled></label>
+      <p class="maq-pred" data-pred aria-live="polite">Todavía no vio ningún caso: no puede decir nada.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Cómo infiere una máquina (imagen de la clase-1, con los colores de EVA) -->
+<section class="slide" data-titulo="¿Cómo infiere una máquina?" data-parte="Parte 1 · La definición">
+  <figure class="media-der"><img src="../comun/img/red-neuronal.webp" alt="Red neuronal: nodos en capas unidos por líneas de luz azul y violeta"></figure>
+  <div class="col ancho-txt">
+    <p class="kicker anim">Parte 1 · Por dentro</p>
+    <h1 class="anim" style="--d:1">¿Cómo infiere una máquina?</h1>
+    <p class="lead anim" style="--d:2">Aprende de <b>ejemplos</b>, no de reglas que alguien escribió a mano. Le muestras miles de casos ya resueltos y busca qué se repite en ellos.</p>
+    <div class="destacado anim" style="--d:3"><svg class="i"><use href="#i-cpu"/></svg><p>A eso se le llama <b>aprendizaje automático</b> (<i>machine learning</i>), y es lo que el considerando 12 tiene en mente cuando habla de «aprendizaje».</p></div>
+    <p class="como anim" style="--d:4"><svg class="i"><use href="#i-arrow-right"/></svg>En la lámina que sigue lo ves funcionar, con un filtro de correo.</p>
+  </div>
+</section>
+
+<!-- Laboratorio · Entrena tu filtro de correo (experiencia de la clase-1, js/exp-entrena.js) -->
+<section class="slide" data-titulo="Laboratorio: entrena tu filtro de correo" data-parte="Parte 1 · La definición">
+  <div class="vista-original">
+    <div class="cab-media">
+      <header class="cab">
+        <p class="kicker anim">Parte 1 · Así aprende</p>
+        <h1 class="anim" style="--d:1">De los ejemplos a la predicción</h1>
+        <p class="lead anim" style="--d:2">Nadie le escribe al filtro qué es spam: lo saca de los correos que las personas marcaron.</p>
+      </header>
+      <figure class="media baja hud anim" style="--d:2"><img src="../comun/img/robot-correo.webp" alt="Robot que ordena sobres de correo en dos bandejas"></figure>
+    </div>
+    <div class="pipeline anim" style="--d:3">
+      <div class="pipe-paso"><span class="pipe-ico"><svg class="i"><use href="#i-mails"/></svg></span><p class="pipe-t">Ejemplos</p><p class="pipe-d">Miles de correos marcados «spam» o «no spam»</p></div>
+      <div class="flecha" aria-hidden="true"><i></i></div>
+      <div class="pipe-paso"><span class="pipe-ico"><svg class="i"><use href="#i-repeat"/></svg></span><p class="pipe-t">Entrenamiento</p><p class="pipe-d">Busca los patrones que se repiten</p></div>
+      <div class="flecha" style="--d:1" aria-hidden="true"><i></i></div>
+      <div class="pipe-paso"><span class="pipe-ico"><svg class="i"><use href="#i-brain-circuit"/></svg></span><p class="pipe-t">Modelo</p><p class="pipe-d">Lo que aprendió, listo para usar</p></div>
+      <div class="flecha" style="--d:2" aria-hidden="true"><i></i></div>
+      <div class="pipe-paso final"><span class="pipe-ico"><svg class="i"><use href="#i-mail-warning"/></svg></span><p class="pipe-t">Predicción</p><p class="pipe-d">Correo nuevo: <b>97 % spam</b></p></div>
+    </div>
+    <div class="banda anim" style="--d:4"><span class="ico-b"><svg class="i"><use href="#i-monitor"/></svg></span><p>En un computador, esta lámina es un laboratorio: etiquetas los correos y ves qué aprende el filtro.</p></div>
+  </div>
+  <div class="vista-exp" data-exp="entrena">
+    <header class="cab"><p class="kicker">Laboratorio · Cambia las etiquetas y mira qué aprende</p><h1>Entrena tu filtro de correo</h1></header>
+  </div>
+</section>
+
+<!-- Laboratorio · Viaje al interior de un modelo que genera texto (lámina 24 de la clase-1, js/exp-interior.js) -->
+<section class="slide" data-titulo="Laboratorio: un modelo que escribe, por dentro" data-parte="Parte 1 · La definición">
+  <div class="vista-original">
+    <header class="cab"><p class="kicker">Parte 1 · La que redacta</p><h1>Predice la palabra más probable, una tras otra</h1></header>
+    <div class="dos-col parejo crece">
+      <article class="card col anim" style="--d:1">
+        <div class="chat"><svg class="i"><use href="#i-pencil"/></svg><span>Completa la frase antes de mirar las barras</span></div>
+        <p class="frase-grande">«Hoy es lunes y tengo que ir al…»</p>
+        <div class="barras">
+          <div class="barra top" style="--w:88%"><p class="b-pal">trabajo</p><div class="b-pista"><i></i></div><p class="b-et">muy probable</p></div>
+          <div class="barra" style="--w:44%;--d:1"><p class="b-pal">médico</p><div class="b-pista"><i></i></div><p class="b-et"></p></div>
+          <div class="barra" style="--w:32%;--d:2"><p class="b-pal">banco</p><div class="b-pista"><i></i></div><p class="b-et"></p></div>
+          <div class="barra" style="--w:8%;--d:3"><p class="b-pal">gimnasio</p><div class="b-pista"><i></i></div><p class="b-et">poco probable</p></div>
+        </div>
+      </article>
+      <ol class="pasos-v anim" style="--d:2">
+        <li><p><b>Aprendió</b> de millones de textos, antes de que tú le escribieras.</p></li>
+        <li><p><b>Recibe tu encargo:</b> lo que le pides, con lo que tú le das.</p></li>
+        <li><p><b>Predice</b> la palabra más probable, una tras otra.</p></li>
+        <li><p><b>Entrega un contenido</b> que suena bien, aunque no siempre sea cierto.</p></li>
+        <li><p><b>Para la ley:</b> infiere cómo generar un contenido. Queda dentro.</p></li>
+      </ol>
+    </div>
+    <p class="fuente">Las barras son un ejemplo ilustrativo. En un computador, esta lámina es un laboratorio con un modelo real y diminuto.</p>
+  </div>
+  <div class="vista-exp" data-exp="interior">
+    <header class="cab"><p class="kicker">Laboratorio · Viaje al interior de un modelo real</p><h1>La que redacta: predice una letra tras otra</h1></header>
+  </div>
+</section>
+
+<!-- 10 · La única que es ley: Unión Europea -->
+<section class="slide" data-titulo="El Reglamento europeo" data-parte="Parte 1 · La definición" data-hito="mitad">
+  <div class="cab-media">
+    <header class="cab"><p class="kicker">Parte 1 · Unión Europea</p><h1>El Reglamento europeo: la única que hoy obliga</h1></header>
+    <figure class="media baja hud anim" style="--d:1"><img src="../comun/img/linea-encendida.webp" alt="Una hoja de cristal con renglones tenues y una sola línea encendida en violeta"></figure>
+  </div>
+  <div class="dos-col crece">
+    <figure class="card norma chica anim" style="--d:1">
+      <blockquote>«"sistema de IA": un sistema basado en una máquina que está diseñado para funcionar con distintos niveles de autonomía y que pueda mostrar capacidad de adaptación tras el despliegue, y que, para objetivos explícitos o implícitos, <mark>infiere</mark> de la información de entrada que recibe la manera de generar resultados de salida, como predicciones, contenidos, recomendaciones o decisiones, que pueden influir en entornos físicos o virtuales;»</blockquote>
+      <figcaption>Reglamento (UE) 2024/1689, artículo 3, punto 1. Versión oficial en español, con la corrección de 9 de octubre de 2025.</figcaption>
+    </figure>
+    <ul class="datos anim" style="--d:2">
+      <li><svg class="i"><use href="#i-badge-check"/></svg><p>Es un reglamento de la Unión Europea, de 13 de junio de 2024: <b>ley vigente</b>, no una recomendación.</p></li>
+      <li><svg class="i"><use href="#i-calendar-check"/></svg><p>La definición se aplica desde el <b>2 de febrero de 2025</b> (artículo 113, letra a).</p></li>
+      <li><svg class="i"><use href="#i-pencil"/></svg><p>La corrección de 2025 cambió «puede mostrar» por <b>«pueda mostrar»</b>. La reforma de 2026 no tocó este punto.</p></li>
+    </ul>
+  </div>
+  <p class="fuente">Fuentes: Reglamento (UE) 2024/1689 y su corrección de errores (DOUE, 9-10-2025); Reglamento (UE) 2026/1744.</p>
+</section>
+
+<!-- 11 · Considerando 12 -->
+<section class="slide" data-titulo="El considerando 12" data-parte="Parte 1 · La definición">
+  <header class="cab"><p class="kicker">Parte 1 · Qué quiere decir «inferir»</p><h1>El considerando 12 dice qué queda dentro y qué queda fuera</h1><p class="lead">Las leyes europeas llevan, antes de los artículos, párrafos numerados que explican su intención: los considerandos.</p></header>
+  <div class="dos-col parejo crece">
+    <figure class="card norma chica anim" style="--d:1">
+      <h3>Dentro</h3>
+      <blockquote>«La capacidad de inferencia de un sistema de IA <mark>trasciende el tratamiento básico de datos</mark>, al permitir el aprendizaje, el razonamiento o la modelización.»</blockquote>
+      <figcaption>Considerando 12</figcaption>
+    </figure>
+    <figure class="card norma chica anim" style="--d:2">
+      <h3>Fuera</h3>
+      <blockquote>La definición «no debe incluir los sistemas basados en las <mark class="nuevo">normas definidas únicamente por personas físicas</mark> para ejecutar automáticamente operaciones.»</blockquote>
+      <figcaption>Considerando 12</figcaption>
+    </figure>
+  </div>
+  <div class="banda anim" style="--d:3"><span class="ico-b"><svg class="i"><use href="#i-bookmark"/></svg></span><p>La Comisión Europea publicó además directrices para interpretar la definición. <b>No son vinculantes.</b> Las verás en el módulo 1.2.</p></div>
+</section>
+
+<!-- Ejemplos · tarjetas que giran -->
+<section class="slide" data-titulo="Seis programas que ya conoces" data-parte="Parte 1 · La definición">
+  <header class="cab"><p class="kicker">Ejemplos · Piensa la respuesta y gira la tarjeta</p><h1>Seis programas que ya conoces: ¿dentro o fuera?</h1></header>
+  <div class="grid-3 crece giros">
+    <button type="button" class="giro anim" style="--d:1"><span class="giro-int">
+      <span class="cara frente"><span class="giro-ico"><svg class="i"><use href="#i-calendar"/></svg></span><span class="giro-t">Calculadora de plazos</span><span class="giro-d">Cuenta los días hábiles desde la notificación.</span><span class="giro-pista"><svg class="i"><use href="#i-repeat"/></svg>Girar</span></span>
+      <span class="cara dorso fuera"><span class="giro-sello">Fuera</span><span class="giro-d">Aplica una regla que alguien programó: contar días y saltarse los feriados. No infiere.</span></span>
+    </span></button>
+    <button type="button" class="giro anim" style="--d:2"><span class="giro-int">
+      <span class="cara frente"><span class="giro-ico"><svg class="i"><use href="#i-languages"/></svg></span><span class="giro-t">Traductor automático</span><span class="giro-d">Pasa un contrato del inglés al español.</span><span class="giro-pista"><svg class="i"><use href="#i-repeat"/></svg>Girar</span></span>
+      <span class="cara dorso dentro"><span class="giro-sello">Dentro</span><span class="giro-d">Aprendió de millones de textos traducidos y genera un contenido nuevo a partir del tuyo.</span></span>
+    </span></button>
+    <button type="button" class="giro anim" style="--d:3"><span class="giro-int">
+      <span class="cara frente"><span class="giro-ico"><svg class="i"><use href="#i-search"/></svg></span><span class="giro-t">Buscador por palabra exacta</span><span class="giro-d">Lista los fallos que contienen «lucro cesante».</span><span class="giro-pista"><svg class="i"><use href="#i-repeat"/></svg>Girar</span></span>
+      <span class="cara dorso fuera"><span class="giro-sello">Fuera</span><span class="giro-d">Compara letras: el texto contiene la frase o no la contiene. Es tratamiento básico de datos.</span></span>
+    </span></button>
+    <button type="button" class="giro anim" style="--d:4"><span class="giro-int">
+      <span class="cara frente"><span class="giro-ico"><svg class="i"><use href="#i-mic"/></svg></span><span class="giro-t">Transcriptor de audiencias</span><span class="giro-d">Convierte la grabación en texto.</span><span class="giro-pista"><svg class="i"><use href="#i-repeat"/></svg>Girar</span></span>
+      <span class="cara dorso dentro"><span class="giro-sello">Dentro</span><span class="giro-d">Reconoce la voz porque aprendió de miles de horas de audio. Nadie le escribió cómo suena cada palabra.</span></span>
+    </span></button>
+    <button type="button" class="giro anim" style="--d:5"><span class="giro-int">
+      <span class="cara frente"><span class="giro-ico"><svg class="i"><use href="#i-file-text"/></svg></span><span class="giro-t">Plantilla de escrito</span><span class="giro-d">Rellena el nombre, el rol y el tribunal en un formato fijo.</span><span class="giro-pista"><svg class="i"><use href="#i-repeat"/></svg>Girar</span></span>
+      <span class="cara dorso fuera"><span class="giro-sello">Fuera</span><span class="giro-d">Pone cada dato en el lugar que una persona definió. No produce nada que no le hayan indicado.</span></span>
+    </span></button>
+    <button type="button" class="giro anim" style="--d:6"><span class="giro-int">
+      <span class="cara frente"><span class="giro-ico"><svg class="i"><use href="#i-thumbs-up"/></svg></span><span class="giro-t">«Fallos parecidos al tuyo»</span><span class="giro-d">Sugiere sentencias según las que otros abrieron después de leer la misma.</span><span class="giro-pista"><svg class="i"><use href="#i-repeat"/></svg>Girar</span></span>
+      <span class="cara dorso dentro"><span class="giro-sello">Dentro</span><span class="giro-d">Saca del comportamiento de muchos usuarios qué recomendarte. Esa relación la aprendió de los datos.</span></span>
+    </span></button>
+  </div>
+  <p class="fuente">Ejemplos armados para este curso. Un caso real se decide mirando cómo está hecho el programa.</p>
+</section>
+
+<!-- Tres preguntas para un caso real (imagen de la clase-1, con los colores de EVA) -->
+<section class="slide" data-titulo="Tres preguntas para un caso real" data-parte="Parte 1 · La definición">
+  <figure class="media-der"><img src="../comun/img/mirar-adentro.webp" alt="Una caja oscura y traslúcida; una lupa deja ver los circuitos que tiene dentro" style="--foco:38% 50%"></figure>
+  <div class="col ancho-txt">
+    <p class="kicker anim">Parte 1 · En la práctica</p>
+    <h1 class="anim" style="--d:1">Para decidir un caso real, mira adentro</h1>
+    <p class="lead anim" style="--d:2">El nombre comercial no sirve: «inteligente» o «con IA» lo dice cualquiera. Lo que decide es cómo está hecho el programa.</p>
+    <ol class="pasos-v anim" style="--d:3">
+      <li><p><b>¿Quién escribió la regla?</b> Si fue una persona, queda fuera.</p></li>
+      <li><p><b>¿Aprendió de datos?</b> Si sacó de ejemplos cómo responder, infiere.</p></li>
+      <li><p><b>¿Qué entrega?</b> Una predicción, un contenido, una recomendación o una decisión.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 12 · Mito o realidad -->
+<section class="slide" data-titulo="¿Mito o realidad?" data-parte="Parte 1 · La definición">
+  <header class="cab"><p class="kicker">Comprueba · Elige en cada tarjeta</p><h1>¿Mito o realidad?</h1></header>
+  <div class="grid-3 crece">
+    <article class="card auto breve anim" style="--d:1" data-auto>
+      <p class="mini-et">Afirmación 1</p>
+      <p class="frase">«Para que la ley lo llame IA, el sistema tiene que ser inteligente.»</p>
+      <div class="opciones"><button type="button" class="opcion" data-correcta><span class="op-t">Mito</span></button><button type="button" class="opcion"><span class="op-t">Realidad</span></button></div>
+      <div class="respuesta" hidden><p class="veredicto-chip" data-es="es un mito"></p><p class="explica">Ninguna de estas definiciones define «inteligencia». Definen un sistema por lo que produce y por cómo llega a producirlo.</p></div>
+    </article>
+    <article class="card auto breve anim" style="--d:2" data-auto>
+      <p class="mini-et">Afirmación 2</p>
+      <p class="frase">«Un programa que sólo sigue reglas escritas por personas queda fuera de la definición europea.»</p>
+      <div class="opciones"><button type="button" class="opcion"><span class="op-t">Mito</span></button><button type="button" class="opcion" data-correcta><span class="op-t">Realidad</span></button></div>
+      <div class="respuesta" hidden><p class="veredicto-chip" data-es="es realidad"></p><p class="explica">Lo dice el considerando 12: la definición no debe incluir los sistemas basados en normas definidas únicamente por personas.</p></div>
+    </article>
+    <article class="card auto breve anim" style="--d:3" data-auto>
+      <p class="mini-et">Afirmación 3</p>
+      <p class="frase">«Si un programa conversa por chat, es un sistema de IA.»</p>
+      <div class="opciones"><button type="button" class="opcion" data-correcta><span class="op-t">Mito</span></button><button type="button" class="opcion"><span class="op-t">Realidad</span></button></div>
+      <div class="respuesta" hidden><p class="veredicto-chip" data-es="es un mito"></p><p class="explica">Conversar no es el criterio: un menú de respuestas fijas también «conversa». Lo que cuenta es si el sistema infiere.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- 13 · Parte 2 -->
+<section class="slide seccion p3" data-titulo="Parte 2 · De un texto a otro" data-parte="Parte 2 · De un texto a otro">
+  <img class="fondo-img tenue" src="../comun/img/tres-giros.webp" alt="">
+  <div class="sec-cont">
+    <p class="sec-num no-pptx anim" aria-hidden="true">02</p>
+    <div class="sec-txt">
+      <p class="kicker anim" style="--d:1">Parte 2 de 3</p>
+      <h1 class="titulo-xl anim" style="--d:2">De un texto a otro</h1>
+      <p class="lead anim" style="--d:3">Quién adoptó la definición, quién la cambió y a quién obliga</p>
+    </div>
+  </div>
+</section>
+
+<!-- 14 · La cadena -->
+<section class="slide p3" data-titulo="Una definición que viaja" data-parte="Parte 2 · De un texto a otro">
+  <header class="cab"><p class="kicker anim">Parte 2 · La cadena · Toca cada eslabón</p><h1 class="anim" style="--d:1">Una definición que viaja</h1><p class="lead anim" style="--d:2">Casi las mismas palabras pasaron de un texto al siguiente.</p></header>
+  <div class="pipeline anim" style="--d:3">
+    <button type="button" class="pipe-paso eslabon" data-popup="c2019"><span class="pipe-ico"><svg class="i"><use href="#i-book-open"/></svg></span><p class="pipe-t">OCDE, 2019</p><p class="pipe-d">Primera versión. Se apoya en el manual universitario de Russell y Norvig.</p><span class="abre-pista">Ver más</span></button>
+    <div class="flecha" aria-hidden="true"><i></i></div>
+    <button type="button" class="pipe-paso eslabon" data-popup="c2023"><span class="pipe-ico"><svg class="i"><use href="#i-refresh-cw"/></svg></span><p class="pipe-t">OCDE, 2023</p><p class="pipe-d">La revisa. Es el texto que acabas de leer.</p><span class="abre-pista">Ver más</span></button>
+    <div class="flecha" style="--d:1" aria-hidden="true"><i></i></div>
+    <button type="button" class="pipe-paso eslabon" data-popup="cue"><span class="pipe-ico"><svg class="i"><use href="#i-badge-check"/></svg></span><p class="pipe-t">Unión Europea, 2024</p><p class="pipe-d">La adopta con ajustes y la convierte en ley.</p><span class="abre-pista">Ver más</span></button>
+    <div class="flecha" style="--d:2" aria-hidden="true"><i></i></div>
+    <button type="button" class="pipe-paso eslabon" data-popup="ccoe"><span class="pipe-ico"><svg class="i"><use href="#i-handshake"/></svg></span><p class="pipe-t">Consejo de Europa, 2024</p><p class="pipe-d">La repite casi literalmente en un tratado.</p><span class="abre-pista">Ver más</span></button>
+    <div class="flecha" style="--d:3" aria-hidden="true"><i></i></div>
+    <button type="button" class="pipe-paso final eslabon" data-popup="cchile"><span class="pipe-ico"><svg class="i"><use href="#i-map-pin"/></svg></span><p class="pipe-t">Chile, 2024</p><p class="pipe-d">Un proyecto de ley la traduce.</p><span class="abre-pista">Ver más</span></button>
+  </div>
+  <div class="banda anim" style="--d:4"><span class="ico-b"><svg class="i"><use href="#i-copy"/></svg></span><p>Cuando un texto se copia, <b>sus zonas grises viajan con él</b>: lo que Europa discuta sobre esas palabras llegará a Chile con la misma frase.</p></div>
+</section>
+
+<!-- 15 · Chile: el proyecto -->
+<section class="slide p3" data-titulo="Chile: un proyecto, todavía no una ley" data-parte="Parte 2 · De un texto a otro">
+  <div class="cab-media">
+    <header class="cab"><p class="kicker">Parte 2 · Chile · Boletín 16821-19</p><h1>Chile: un proyecto, todavía no una ley</h1></header>
+    <figure class="media baja hud anim" style="--d:1"><img src="../comun/img/a-medio-armar.webp" alt="Una estructura de bloques de luz: sólida abajo y todavía en contorno arriba"></figure>
+  </div>
+  <div class="etapas de-4 crece">
+    <article class="card etapa anim" style="--d:1"><p class="etapa-n">1</p><p class="fecha">7 de mayo de 2024</p><h3>Ingresa</h3><p>El Presidente envía al Congreso el proyecto que regula los sistemas de IA. Su mensaje cita la definición de la OCDE de 2023.</p></article>
+    <div class="etapa-flecha no-pptx" aria-hidden="true"></div>
+    <article class="card etapa anim" style="--d:2"><p class="etapa-n">2</p><p class="fecha">13 de octubre de 2025</p><h3>Pasa la Cámara</h3><p>La Cámara de Diputadas y Diputados lo aprueba y lo despacha al Senado.</p></article>
+    <div class="etapa-flecha no-pptx" aria-hidden="true"></div>
+    <article class="card etapa anim" style="--d:3"><p class="etapa-n">3</p><p class="fecha">26 de octubre de 2026</p><h3>Comisión del Senado</h3><p>La comisión que lo estudia lo aprueba en general, por la unanimidad de sus integrantes presentes.</p></article>
+    <div class="etapa-flecha no-pptx" aria-hidden="true"></div>
+    <article class="card etapa clave anim" style="--d:4"><p class="etapa-n">4</p><p class="fecha">Lo que falta</p><h3>Sala y artículos</h3><p>Que lo vote la Sala del Senado y que después se discuta artículo por artículo.</p></article>
+  </div>
+  <p class="fuente">Estado al 29 de noviembre de 2026. Fuente: Senado, tramitación del Boletín 16821-19.</p>
+</section>
+
+<!-- 16 · La definición chilena cambió -->
+<section class="slide p3" data-titulo="La definición chilena cambió en el camino" data-parte="Parte 2 · De un texto a otro">
+  <header class="cab"><p class="kicker">Parte 2 · Chile · Artículo 3 n.º 1</p><h1>La definición chilena cambió en el camino</h1></header>
+  <div class="dos-col parejo crece">
+    <figure class="card norma chica anim" style="--d:1">
+      <h3>Como ingresó (2024)</h3>
+      <blockquote>«Sistema de IA: sistema basado en máquinas que, por objetivos explícitos o implícitos infiere, a partir de la entrada que recibe, cómo generar salidas tales como predicciones, contenidos, recomendaciones o decisiones que pueden influir en entornos físicos o virtuales. Los distintos sistemas de IA pueden variar en sus niveles de autonomía y adaptabilidad tras su implementación.»</blockquote>
+      <figcaption>Mensaje de 7 de mayo de 2024</figcaption>
+    </figure>
+    <figure class="card norma chica anim" style="--d:2">
+      <h3>Como salió de la Cámara (2025)</h3>
+      <blockquote>«Sistema de IA: sistema basado en máquinas, <mark class="nuevo">algoritmos o modelos matemáticos</mark> que, en función de objetivos explícitos o implícitos infiere, a partir de los datos de entrada que recibe, cómo generar <mark class="nuevo">resultados</mark> o salidas, tales como predicciones, contenidos, recomendaciones o decisiones que pueden influir en entornos <mark class="nuevo">sociales</mark>, físicos o virtuales. Los distintos sistemas de IA pueden variar en sus niveles de autonomía y adaptabilidad tras su implementación.»</blockquote>
+      <figcaption>Oficio de 13 de octubre de 2025. Es el texto que hoy estudia el Senado.</figcaption>
+    </figure>
+  </div>
+  <div class="banda anim" style="--d:3"><span class="ico-b"><svg class="i"><use href="#i-search"/></svg></span><p>La Cámara agregó palabras, marcadas en azul. <b>«Infiere» sigue en su lugar.</b> Mientras sea proyecto, el texto puede volver a cambiar.</p></div>
+</section>
+
+<!-- 17 · El tratado -->
+<section class="slide p3" data-titulo="El tratado: firmado, pero todavía no rige" data-parte="Parte 2 · De un texto a otro">
+  <header class="cab"><p class="kicker">Parte 2 · Consejo de Europa</p><h1>El tratado: firmado, pero todavía no rige</h1><p class="lead">El Consejo de Europa no es la Unión Europea: reúne a 46 Estados y se dedica a los derechos humanos.</p></header>
+  <div class="dos-col crece">
+    <div class="card cifra anim" style="--d:1">
+      <img class="cifra-img" src="../comun/img/cinco-anillos.webp" alt="Cinco anillos en fila: dos encendidos y tres apagados">
+      <p class="cifra-n">2 de 5</p>
+      <p class="cifra-t">ratificaciones reunidas. Entra en vigor con cinco, y al menos tres deben ser de Estados miembros del Consejo de Europa.</p>
+    </div>
+    <ul class="datos anim" style="--d:2">
+      <li><svg class="i"><use href="#i-file-text"/></svg><p>Convenio Marco sobre IA y derechos humanos, democracia y Estado de derecho. Adoptado el <b>17 de mayo de 2024</b>.</p></li>
+      <li><svg class="i"><use href="#i-copy"/></svg><p>Su artículo 2 repite casi literalmente la definición de la OCDE de 2023.</p></li>
+      <li><svg class="i"><use href="#i-check"/></svg><p>Lo ratificaron la Unión Europea (15-05-2026) y Bosnia y Herzegovina (28-10-2026).</p></li>
+      <li><svg class="i"><use href="#i-map-pin"/></svg><p><b>Chile no lo ha firmado.</b></p></li>
+    </ul>
+  </div>
+  <p class="fuente">Estado al 29 de noviembre de 2026. Fuente: Oficina de Tratados del Consejo de Europa, CETS n.º 225.</p>
+</section>
+
+<!-- 18 · UNESCO y NIST -->
+<section class="slide p3" data-titulo="Dos que tomaron otro camino" data-parte="Parte 2 · De un texto a otro">
+  <header class="cab"><p class="kicker">Parte 2 · Fuera de la cadena</p><h1>Dos que tomaron otro camino</h1></header>
+  <div class="dos-col parejo crece">
+    <figure class="card norma chica anim" style="--d:1">
+      <h3>UNESCO, 2021: no definir</h3>
+      <blockquote>La Recomendación «no pretende proporcionar una única definición de la IA, ya que tal definición tendría que cambiar con el tiempo en función de los avances tecnológicos».</blockquote>
+      <p class="de">Recomendación sobre la ética de la IA, párrafo 2. Adoptada el 23 de noviembre de 2021 por sus 193 Estados miembros. Describe los sistemas por lo que «se asemeja a un comportamiento inteligente».</p>
+    </figure>
+    <figure class="card norma chica anim" style="--d:2">
+      <h3>NIST, 2023: la versión anterior</h3>
+      <blockquote>El instituto de estándares de Estados Unidos adaptó la definición de la OCDE de <mark class="nuevo">2019</mark> y la de una norma técnica, la ISO/IEC 22989.</blockquote>
+      <p class="de">Marco de gestión de riesgos de IA (AI RMF 1.0), enero de 2023. Es voluntario. Está en revisión y todavía no hay una versión nueva.</p>
+    </figure>
+  </div>
+  <p class="fuente">Fuentes: UNESCO (2021); NIST (2023).</p>
+</section>
+
+<!-- 19 · Tabla -->
+<section class="slide p3" data-titulo="Seis textos, lado a lado" data-parte="Parte 2 · De un texto a otro">
+  <header class="cab"><p class="kicker">Parte 2 · Antes de mirar, responde en cada fila</p><h1>Seis textos, lado a lado</h1></header>
+  <table class="tabla densa anim" style="--d:1">
+    <thead><tr><th>Texto</th><th>Año</th><th>¿Obliga hoy?</th><th>Qué hace con la definición</th></tr></thead>
+    <tbody>
+      <tr><td><b>OCDE</b>, Recomendación</td><td>2023</td><td data-auto><div class="opciones"><button type="button" class="opcion"><span class="op-t">Sí</span></button><button type="button" class="opcion"><span class="op-t">Aún no</span></button><button type="button" class="opcion" data-correcta><span class="op-t">No</span></button></div><div class="respuesta" hidden><span class="no-chip">No · recomienda</span></div></td><td>Es el texto de origen: un sistema que infiere cómo generar salidas.</td></tr>
+      <tr><td><b>Unión Europea</b>, Reglamento 2024/1689</td><td>2024</td><td data-auto><div class="opciones"><button type="button" class="opcion" data-correcta><span class="op-t">Sí</span></button><button type="button" class="opcion"><span class="op-t">Aún no</span></button><button type="button" class="opcion"><span class="op-t">No</span></button></div><div class="respuesta" hidden><span class="si-chip">Sí · desde feb. 2025</span></div></td><td>La adopta y agrega «diseñado para funcionar con distintos niveles de autonomía».</td></tr>
+      <tr><td><b>Consejo de Europa</b>, Convenio Marco</td><td>2024</td><td data-auto><div class="opciones"><button type="button" class="opcion"><span class="op-t">Sí</span></button><button type="button" class="opcion" data-correcta><span class="op-t">Aún no</span></button><button type="button" class="opcion"><span class="op-t">No</span></button></div><div class="respuesta" hidden><span class="aun-chip">Todavía no rige</span></div></td><td>La repite casi literalmente.</td></tr>
+      <tr><td><b>Chile</b>, Boletín 16821-19</td><td>2024</td><td data-auto><div class="opciones"><button type="button" class="opcion"><span class="op-t">Sí</span></button><button type="button" class="opcion"><span class="op-t">Aún no</span></button><button type="button" class="opcion" data-correcta><span class="op-t">No</span></button></div><div class="respuesta" hidden><span class="no-chip">No · es proyecto</span></div></td><td>La traduce; la Cámara le agregó palabras.</td></tr>
+      <tr><td><b>UNESCO</b>, Recomendación</td><td>2021</td><td data-auto><div class="opciones"><button type="button" class="opcion"><span class="op-t">Sí</span></button><button type="button" class="opcion"><span class="op-t">Aún no</span></button><button type="button" class="opcion" data-correcta><span class="op-t">No</span></button></div><div class="respuesta" hidden><span class="no-chip">No · recomienda</span></div></td><td>Renuncia a una definición única.</td></tr>
+      <tr><td><b>NIST</b>, AI RMF 1.0</td><td>2023</td><td data-auto><div class="opciones"><button type="button" class="opcion"><span class="op-t">Sí</span></button><button type="button" class="opcion"><span class="op-t">Aún no</span></button><button type="button" class="opcion" data-correcta><span class="op-t">No</span></button></div><div class="respuesta" hidden><span class="no-chip">No · voluntario</span></div></td><td>Adapta la versión de la OCDE de 2019.</td></tr>
+    </tbody>
+  </table>
+  <div class="banda anim" style="--d:2"><span class="ico-b"><svg class="i"><use href="#i-lightbulb"/></svg></span><p><b>Ninguna define «inteligencia».</b> Todas definen un sistema por lo que produce y por cómo llega a producirlo.</p></div>
+</section>
+
+<!-- 20 · Parte 3 -->
+<section class="slide seccion p4" data-titulo="Parte 3 · Ahora tú" data-parte="Parte 3 · Ahora tú" data-hito="practica">
+  <img class="fondo-img tenue" src="../comun/img/comprobar.webp" alt="">
+  <div class="sec-cont">
+    <p class="sec-num no-pptx anim" aria-hidden="true">03</p>
+    <div class="sec-txt">
+      <p class="kicker anim" style="--d:1">Parte 3 de 3</p>
+      <h1 class="titulo-xl anim" style="--d:2">Ahora tú</h1>
+      <p class="lead anim" style="--d:3">Cinco programas para clasificar y cinco preguntas para comprobar lo que te llevas</p>
+    </div>
+  </div>
+</section>
+
+<!-- 21 · Práctica -->
+<section class="slide p4" data-titulo="Práctica: cinco programas, una definición" data-parte="Parte 3 · Ahora tú" data-pie="no" id="practica">
+  <header class="cab"><p class="kicker">Práctica · Sin IA, con la definición a la vista</p><h1>Cinco programas, una definición</h1></header>
+  <div class="practica crece">
+    <div class="card serie" data-serie="practica">
+      <script type="application/json">
+[
+  {"texto": "Un programa que ordena los expedientes de la clínica jurídica por fecha de ingreso, de más antiguo a más nuevo.", "opciones": ["Sistema de IA", "No es sistema de IA"], "correcta": 1, "porque": "Aplica una regla escrita por una persona: ordenar por fecha. No infiere nada. Es «tratamiento básico de datos», que el considerando 12 deja fuera."},
+  {"texto": "Un programa que, entrenado con miles de sentencias anteriores, estima la probabilidad de que un recurso prospere.", "opciones": ["Sistema de IA", "No es sistema de IA"], "correcta": 0, "porque": "Infiere de los datos, las sentencias anteriores, cómo generar una predicción. Es el caso típico de la definición."},
+  {"texto": "Una planilla que calcula los intereses de una deuda con la fórmula que el abogado escribió en una celda.", "opciones": ["Sistema de IA", "No es sistema de IA"], "correcta": 1, "porque": "La fórmula la definió el abogado. Es un sistema basado en normas definidas únicamente por personas, que el considerando 12 excluye."},
+  {"texto": "Un asistente de chat que redacta el borrador de una demanda a partir de lo que le cuentas del caso.", "opciones": ["Sistema de IA", "No es sistema de IA"], "correcta": 0, "porque": "Genera contenidos infiriendo de la entrada que recibe, tu relato, y de lo que aprendió en su entrenamiento."},
+  {"texto": "Un filtro de correo que, cada vez que marcas un mensaje como no deseado, aprende y bloquea mejor los siguientes.", "opciones": ["Sistema de IA", "No es sistema de IA"], "correcta": 0, "porque": "Aprende de tus marcas y cambia después de instalado: es la «capacidad de adaptación tras el despliegue» del artículo 3. Que sea modesto no lo saca de la definición."}
+]
+      </script>
+    </div>
+    <aside class="card ayuda">
+      <h3>Tenlo a la vista</h3>
+      <p><b>Artículo 3, punto 1:</b> un sistema basado en una máquina que, para objetivos explícitos o implícitos, <b>infiere</b> de lo que recibe cómo generar predicciones, contenidos, recomendaciones o decisiones.</p>
+      <p><b>Considerando 12:</b> quedan fuera los sistemas basados en normas definidas únicamente por personas.</p>
+      <p>En cada caso pregúntate: ¿infiere de datos, o aplica reglas que escribió alguien?</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 22 · Autoevaluación -->
+<section class="slide p4" data-titulo="Autoevaluación" data-parte="Parte 3 · Ahora tú" data-pie="no" id="evaluacion">
+  <header class="cab"><p class="kicker">Autoevaluación · Sin nota: es para ti</p><h1>Cinco preguntas para cerrar</h1></header>
+  <div class="card serie crece" data-serie="evaluacion">
+    <script type="application/json">
+[
+  {"texto": "Según el Reglamento (UE) 2024/1689 (artículo 3, punto 1, y considerando 12), ¿qué separa a un «sistema de IA» de un programa corriente?", "opciones": ["Que sea tan inteligente como una persona en alguna tarea.", "Que infiera de la información de entrada cómo generar sus resultados, más allá del tratamiento básico de datos.", "Que funcione en internet y pueda conversar.", "Que lo haya fabricado una empresa de tecnología."], "correcta": 1, "porque": "La palabra clave es «infiere». El considerando 12 dice que la capacidad de inferencia «trasciende el tratamiento básico de datos» y deja fuera a los sistemas de reglas definidas únicamente por personas."},
+  {"texto": "«El artículo 3 n.º 1 del proyecto chileno que hoy estudia el Senado es idéntico al que venía en el mensaje de 2024.»", "opciones": ["Verdadero", "Falso"], "correcta": 1, "porque": "La Cámara agregó «algoritmos o modelos matemáticos», «resultados» y «sociales». Conservó «infiere». Mientras sea proyecto, el texto puede volver a cambiar."},
+  {"texto": "De estos textos, ¿cuál es hoy una norma vigente que obliga?", "opciones": ["La Recomendación de la OCDE (2023).", "El proyecto de ley chileno (Boletín 16821-19).", "El Reglamento (UE) 2024/1689.", "El Convenio Marco del Consejo de Europa."], "correcta": 2, "porque": "El Reglamento europeo es ley y su definición se aplica desde el 2 de febrero de 2025. La OCDE recomienda, el proyecto chileno sigue en el Senado y al Convenio le faltan ratificaciones para entrar en vigor."},
+  {"texto": "Un municipio usa un programa que ordena las solicitudes de subsidio por fecha y otro que les asigna un puntaje de «riesgo de fraude» aprendido de casos anteriores. Según la definición europea, ¿cuál es «sistema de IA»?", "opciones": ["Los dos: ambos procesan datos de personas.", "Ninguno: los dos son programas administrativos.", "Sólo el que asigna el puntaje: infiere de los datos.", "Sólo el que ordena por fecha: decide el orden."], "correcta": 2, "porque": "Ordenar por fecha es aplicar una regla escrita por una persona: queda fuera. El puntaje aprendido de casos anteriores infiere de los datos cómo generar una predicción: queda dentro."},
+  {"texto": "¿Qué camino tomó la UNESCO en su Recomendación de 2021?", "opciones": ["Copió la definición de la OCDE de 2019.", "Renunció a una definición única, porque tendría que cambiar con la tecnología.", "Definió la inteligencia artificial como una disciplina científica.", "Prohibió usar la expresión «inteligencia artificial» en textos legales."], "correcta": 1, "porque": "Su párrafo 2 dice que no pretende dar una única definición, «ya que tal definición tendría que cambiar con el tiempo». Es la estrategia opuesta a la de la Unión Europea."}
+]
+    </script>
+  </div>
+</section>
+
+<!-- Vuelve a tus apuestas -->
+<section class="slide" data-titulo="Vuelve a tus tres apuestas" data-parte="Cierre">
+  <header class="cab"><p class="kicker">Cierre · Lo que apostaste al empezar</p><h1>Vuelve a tus tres apuestas</h1></header>
+  <div class="grid-3 crece" data-apuestas-resumen>
+    <article class="card veredicto-ap" data-de="ordena" data-es="no"><span class="pipe-ico"><svg class="i"><use href="#i-list-ordered"/></svg></span><h3>Ordena</h3><p class="ap-tuya"></p><p class="ap-sello fuera">No es sistema de IA</p><p class="ap-por">Ordenar por fecha es aplicar una regla escrita por una persona. Queda fuera por el considerando 12.</p></article>
+    <article class="card veredicto-ap" data-de="recomienda" data-es="ia"><span class="pipe-ico"><svg class="i"><use href="#i-trending-up"/></svg></span><h3>Recomienda</h3><p class="ap-tuya"></p><p class="ap-sello dentro">Sí es sistema de IA</p><p class="ap-por">Saca de casos parecidos a cuál dedicar más horas: infiere de los datos cómo generar una recomendación.</p></article>
+    <article class="card veredicto-ap" data-de="redacta" data-es="ia"><span class="pipe-ico"><svg class="i"><use href="#i-pen-line"/></svg></span><h3>Redacta</h3><p class="ap-tuya"></p><p class="ap-sello dentro">Sí es sistema de IA</p><p class="ap-por">Genera un contenido nuevo infiriendo de lo que le cuentas y de lo que aprendió en su entrenamiento.</p></article>
+  </div>
+  <div class="banda"><span class="ico-b"><svg class="i"><use href="#i-lightbulb"/></svg></span><p data-apuestas-texto>Ahora puedes fundar cada respuesta con el artículo 3 y el considerando 12.</p></div>
+</section>
+
+<!-- 23 · Lo que te llevas -->
+<section class="slide" data-titulo="Lo que te llevas" data-parte="Cierre">
+  <div class="cab-media">
+    <header class="cab"><p class="kicker">Cierre</p><h1>Lo que te llevas</h1></header>
+    <figure class="media baja hud anim" style="--d:1"><img src="../comun/img/umbral.webp" alt="Hilos de luz desordenados cruzan un marco y salen convertidos en un solo haz"></figure>
+  </div>
+  <div class="grid-3 crece">
+    <article class="card idea anim" style="--d:1"><span class="idea-ico"><svg class="i"><use href="#i-sparkles"/></svg></span><p><b>La clave es «infiere».</b> Un sistema de IA saca de los datos cómo responder; un programa corriente aplica reglas que escribió una persona.</p></article>
+    <article class="card idea anim" style="--d:2"><span class="idea-ico"><svg class="i"><use href="#i-copy"/></svg></span><p><b>La definición viaja.</b> De la OCDE pasó a Europa, a un tratado y al proyecto chileno, con sus zonas grises.</p></article>
+    <article class="card idea anim" style="--d:3"><span class="idea-ico"><svg class="i"><use href="#i-badge-check"/></svg></span><p><b>Sólo una obliga hoy:</b> el Reglamento europeo. Y ninguna exige que el sistema sea inteligente.</p></article>
+  </div>
+  <div class="avance anim" style="--d:4" data-avance>
+    <div class="avance-pasos" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p data-avance-texto>Tu avance se guarda en este navegador.</p>
+    <a class="btn" href="../../index.html#cursos">Volver a Mis cursos<svg class="i"><use href="#i-arrow-right"/></svg></a>
+  </div>
+  <p class="fuente">Sigue: módulo 1.2, «Las dudas recientes» (en preparación).</p>
+</section>
+
+<!-- 24 · Referencias (1 de 2) -->
+<section class="slide" data-titulo="Referencias (1 de 2)" data-parte="Cierre">
+  <header class="cab"><p class="kicker">Fuentes · 1 de 2 · Consultadas el 29 de noviembre de 2026</p><h1>Referencias</h1></header>
+  <ul class="refs">
+    <li>Cámara de Diputadas y Diputados de Chile. (2025, 13 de octubre). <i>Oficio N.º 20.843: proyecto de ley que regula los sistemas de inteligencia artificial</i> (Boletines 16821-19 y 15869-19). <a href="https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=35353&tipodoc=ofic" target="_blank" rel="noopener">tramitacion.senado.cl</a></li>
+    <li>Consejo de Europa. (2024). <i>Convenio Marco sobre Inteligencia Artificial y Derechos Humanos, Democracia y Estado de Derecho</i> (CETS n.º 225). <a href="https://rm.coe.int/1680afae3c" target="_blank" rel="noopener">rm.coe.int/1680afae3c</a></li>
+    <li>Consejo de Europa, Oficina de Tratados. (2026). <i>Chart of signatures and ratifications of Treaty 225</i>. <a href="https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225" target="_blank" rel="noopener">coe.int/en/web/conventions</a></li>
+    <li>Diario Constitucional. (2026, 28 de julio). <i>Corte Suprema revisa ingreso automatizado de más de 38 mil escritos que sobrecargó tribunales civiles</i>. <a href="https://www.diarioconstitucional.cl/2026/07/28/corte-suprema-revisa-ingreso-automatizado-de-mas-de-38-mil-escritos-que-sobrecargo-tribunales-civiles/" target="_blank" rel="noopener">diarioconstitucional.cl</a></li>
+    <li>Jueces de los juzgados civiles. (2026, 27 de julio). <i>Oficio sobre el ingreso masivo de escritos</i>. Publicado por El Mostrador. <a href="https://media-front.elmostrador.cl/2026/07/Lea-el-oficio-de-los-jueces-civiles.pdf" target="_blank" rel="noopener">media-front.elmostrador.cl</a></li>
+    <li>National Institute of Standards and Technology. (2023). <i>Artificial intelligence risk management framework (AI RMF 1.0)</i> (NIST AI 100-1). <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" target="_blank" rel="noopener">nvlpubs.nist.gov</a></li>
+    <li>Organización para la Cooperación y el Desarrollo Económicos. (2024). <i>Explanatory memorandum on the updated OECD definition of an AI system</i> (OECD Artificial Intelligence Papers, n.º 8). <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51/623da898-en.pdf" target="_blank" rel="noopener">oecd.org</a></li>
+  </ul>
+</section>
+
+<!-- 25 · Referencias (2 de 2) -->
+<section class="slide" data-titulo="Referencias (2 de 2)" data-parte="Cierre">
+  <header class="cab"><p class="kicker">Fuentes · 2 de 2 · Consultadas el 29 de noviembre de 2026</p><h1>Referencias</h1></header>
+  <ul class="refs">
+    <li>Presidencia de la República de Chile. (2024, 7 de mayo). <i>Mensaje N.º 063-372: proyecto de ley que regula los sistemas de inteligencia artificial</i> (Boletín 16821-19). <a href="https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=33295&tipodoc=ofic" target="_blank" rel="noopener">tramitacion.senado.cl</a></li>
+    <li>Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se establecen normas armonizadas en materia de inteligencia artificial. <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079" target="_blank" rel="noopener">boe.es · DOUE-L-2024-81079</a></li>
+    <li>Corrección de errores del Reglamento (UE) 2024/1689. (2025, 9 de octubre). <i>Diario Oficial de la Unión Europea</i>. <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2025-81474" target="_blank" rel="noopener">boe.es · DOUE-L-2025-81474</a></li>
+    <li>Reglamento (UE) 2026/1744 del Parlamento Europeo y del Consejo, de 8 de julio de 2026. <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81147" target="_blank" rel="noopener">boe.es · DOUE-L-2026-81147</a></li>
+    <li>Senado de Chile. (2026). <i>Tramitación del Boletín 16821-19</i> y primer informe de la Comisión de Desafíos del Futuro, Ciencia, Tecnología e Innovación. <a href="https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16821" target="_blank" rel="noopener">tramitacion.senado.cl</a></li>
+    <li>UNESCO. (2021). <i>Recomendación sobre la ética de la inteligencia artificial</i>. <a href="https://www.unesco.org/es/legal-affairs/recommendation-ethics-artificial-intelligence" target="_blank" rel="noopener">unesco.org</a></li>
+    <li>Imágenes: generadas con inteligencia artificial (Google Flow, Nano Banana) para este módulo, para EVA ACADEMY y para la clase «IA generativa y prompt básico», estas últimas con el color ajustado. La animación de la parte 1 es un dibujo, no un modelo real; el filtro de correo y el modelo que predice letras sí calculan de verdad.</li>
+    <li>Contenido jurídico pendiente de revisión por una persona. Si encuentras un error, avisa a tu docente.</li>
+  </ul>
+</section>
+
+</div>
+</main>
+
+<template id="pop-c2019"><p class="kicker">Eslabón 1 · OCDE, 2019</p><h3 id="popupTitulo">La primera versión</h3><p>La OCDE adoptó en 2019 su Recomendación sobre inteligencia artificial, con una primera definición de «sistema de IA».</p><p>El memorando de la propia OCDE dice que esa definición se construyó sobre la idea de IA del manual universitario de Russell y Norvig, <i>Artificial Intelligence: A Modern Approach</i>.</p><p><b>¿Obliga?</b> No: es una recomendación.</p></template>
+<template id="pop-c2023"><p class="kicker">Eslabón 2 · OCDE, 2023</p><h3 id="popupTitulo">La revisión</h3><p>El 8 de noviembre de 2023 el Consejo de la OCDE revisó la definición. Es el texto que leíste por partes: un sistema basado en una máquina que <b>infiere</b> cómo generar predicciones, contenidos, recomendaciones o decisiones.</p><p><b>¿Obliga?</b> No. Pero es el texto que los demás tomaron como base.</p></template>
+<template id="pop-cue"><p class="kicker">Eslabón 3 · Unión Europea, 2024</p><h3 id="popupTitulo">De recomendación a ley</h3><p>El Reglamento (UE) 2024/1689 recoge la definición en su artículo 3, punto 1, y agrega que el sistema «está diseñado para funcionar con distintos niveles de autonomía».</p><p>Su considerando 12 explica qué es inferir y deja fuera a los programas de reglas escritas por personas.</p><p><b>¿Obliga?</b> Sí: la definición se aplica desde el 2 de febrero de 2025.</p></template>
+<template id="pop-ccoe"><p class="kicker">Eslabón 4 · Consejo de Europa, 2024</p><h3 id="popupTitulo">El primer tratado</h3><p>El Convenio Marco sobre IA y derechos humanos, democracia y Estado de derecho se adoptó el 17 de mayo de 2024. Su artículo 2 repite casi literalmente la definición de la OCDE de 2023.</p><p><b>¿Obliga?</b> Todavía no: lleva 2 de las 5 ratificaciones que necesita para entrar en vigor. Chile no lo ha firmado.</p></template>
+<template id="pop-cchile"><p class="kicker">Eslabón 5 · Chile, 2024</p><h3 id="popupTitulo">El proyecto de ley</h3><p>El mensaje del Boletín 16821-19, de 7 de mayo de 2024, reconoce que sigue a la OCDE: dice que esta «ha provisto una definición actualizada de sistemas de IA que se basa en sus características funcionales».</p><p>La Cámara le agregó palabras en 2025 y hoy lo estudia el Senado.</p><p><b>¿Obliga?</b> No: es un proyecto.</p></template>
+<template id="pop-ocde"><p class="kicker">OCDE · Texto original (noviembre de 2023)</p><h3 id="popupTitulo">Definición de «AI system»</h3><p lang="en">«An AI system is a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.»</p></template>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><!--ICONOS--><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol><symbol id="i-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></symbol><symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z" /></symbol><symbol id="i-brain-circuit" viewBox="0 0 24 24"><path d="M12 13h4" /> <path d="M12 18h6a2 2 0 012 2v1" /> <path d="M12 8h8" /> <path d="M12 9a4.17 4.17 0 01-3 4" /> <path d="M16 8V5a2 2 0 012-2" /> <path d="M6 18a4 4 0 01-2-7.465" /> <path d="M6.004 5.125a4 4 0 00-2.526 5.77" /> <path d="M6.294 6.294A3 3 0 1112 5v13a4 4 0 11-7.967-.518" /> <circle cx="16" cy="13" r="0.5" fill="currentColor" /> <circle cx="18" cy="3" r="0.5" fill="currentColor" /> <circle cx="20" cy="21" r="0.5" fill="currentColor" /> <circle cx="20" cy="8" r="0.5" fill="currentColor" /></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></symbol><symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="m9 15 2 2 4-4" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-circle-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" /></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <rect x="4" y="4" width="16" height="16" rx="2" /> <rect x="8" y="8" width="8" height="8" rx="1" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol><symbol id="i-filter" viewBox="0 0 24 24"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z" /></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4" /> <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3" /> <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /> <path d="m21 3 1 11h-2" /> <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /> <path d="M3 4h8" /></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></symbol><symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6" /> <path d="m4 14 6-6 2-3" /> <path d="M2 5h12" /> <path d="M7 2h1" /> <path d="m22 22-5-10-5 10" /> <path d="M14 18h6" /></symbol><symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /></symbol><symbol id="i-list-ordered" viewBox="0 0 24 24"><path d="M11 5h10" /> <path d="M11 12h10" /> <path d="M11 19h10" /> <path d="M4 4h1v5" /> <path d="M4 9h2" /> <path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02" /></symbol><symbol id="i-mail-warning" viewBox="0 0 24 24"><path d="M22 10.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h12.5" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /> <path d="M20 14v4" /> <path d="M20 22v.01" /></symbol><symbol id="i-mails" viewBox="0 0 24 24"><path d="M17 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 1-1.732" /> <path d="m22 5.5-6.419 4.179a2 2 0 0 1-2.162 0L7 5.5" /> <rect x="7" y="3" width="15" height="12" rx="2" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /></symbol><symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2" /> <line x1="8" x2="16" y1="21" y2="21" /> <line x1="12" x2="12" y1="17" y2="21" /></symbol><symbol id="i-mouse-pointer-click" viewBox="0 0 24 24"><path d="M14 4.1 12 6" /> <path d="m5.1 8-2.9-.8" /> <path d="m6 12-1.9 2" /> <path d="M7.2 2.2 8 5.1" /> <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" /></symbol><symbol id="i-pen-line" viewBox="0 0 24 24"><path d="M13 21h8" /> <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /> <path d="m15 5 4 4" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /> <path d="M21 3v5h-5" /> <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /> <path d="M8 16H3v5" /></symbol><symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4" /> <path d="M3 11v-1a4 4 0 0 1 4-4h14" /> <path d="m7 22-4-4 4-4" /> <path d="M21 13v1a4 4 0 0 1-4 4H3" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><path d="M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" /></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></symbol><symbol id="i-thumbs-up" viewBox="0 0 24 24"><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z" /> <path d="M7 10v12" /></symbol><symbol id="i-trending-up" viewBox="0 0 24 24"><path d="M16 7h6v6" /> <path d="m22 7-8.5 8.5-5-5L2 17" /></symbol><!--/ICONOS--></svg>
+
+<noscript><p style="position:fixed;left:16px;bottom:16px;z-index:40;padding:10px 14px;border-radius:12px;background:#a24dff;color:#fff;font:600 14px sans-serif">Activa JavaScript para recorrer el módulo.</p></noscript>
+</body>
+</html>

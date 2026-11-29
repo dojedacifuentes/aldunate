@@ -1,0 +1,69 @@
+/* =====================================================================
+   MARCA · EVA (skill eva-identidad-visual, assets/eva.css)
+   El motor de las láminas (motor.css, el mismo de la clase-1) no trae colores escritos a mano: todo sale de aquí.
+   Se conservan los nombres de las variables del motor y se cambian los valores por los de EVA:
+     fondo casi negro, un solo gesto de color (el campo de azul a violeta, de izquierda a derecha),
+     Space Grotesk para leer y JetBrains Mono para la voz de sistema.
+   Equivalencias: --ce = azul (lo que avanza) · --ce-claro = azul claro (acento de lectura) ·
+   --fr / --fu = violeta (lo principal) · --fu-claro = lila (lo que dice EVA) · --p3 = índigo claro.
+   Cada color va como tres números para poder usarlo con transparencia: rgba(var(--ce-rgb), .14).
+   ===================================================================== */
+
+/* ---------- Letras (locales, licencia SIL OFL) ---------- */
+@font-face{font-family:"Space Grotesk";src:url("../fonts/SpaceGrotesk-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("../fonts/SpaceGrotesk-Medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("../fonts/SpaceGrotesk-Bold.woff2") format("woff2");font-weight:600 700;font-style:normal;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("../fonts/JetBrainsMono-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("../fonts/JetBrainsMono-SemiBold.woff2") format("woff2");font-weight:500 700;font-style:normal;font-display:swap}
+
+:root{
+  /* ---------- Fondo ---------- */
+  --noche-rgb:3,5,13;            /* #03050d · --fondo de EVA */
+  --noche-2-rgb:8,12,26;         /* #080c1a · --capa: paneles */
+  --noche-3-rgb:13,20,48;        /* #0d1430 · --capa-alta */
+  --halo-deck:#070b1d;           /* resplandor detrás del escenario */
+  --popup-a:#0d1430;
+  --popup-b:#080c1a;
+
+  /* ---------- El campo y sus acentos ---------- */
+  --ce-rgb:42,140,255;           /* #2a8cff · azul: lo que avanza, trazos */
+  --ce-o-rgb:26,112,224;         /* #1a70e0 · azul hondo (botón) */
+  --ce-claro-rgb:127,182,255;    /* #7fb6ff · azul claro: acento de lectura */
+  --fr-rgb:162,77,255;           /* #a24dff · violeta: color principal */
+  --fr-claro-rgb:195,155,255;    /* #c39bff · violeta para leer sobre el fondo */
+  --fu-rgb:162,77,255;           /* #a24dff · lo más importante de la lámina */
+  --fu-claro-rgb:216,204,255;    /* #d8ccff · lila: lo que dice EVA */
+  --p3-rgb:143,147,255;          /* #8f93ff · índigo claro: tercera parte */
+  --en-rgb:127,182,255;          /* #7fb6ff · enlaces */
+  --gr-rgb:42,53,96;             /* #2a3560 · borde fuerte */
+  --alerta-rgb:255,195,92;       /* #ffc35c · aviso */
+
+  /* ---------- Texto ---------- */
+  --tx:#dfe5f7;                  /* lectura (16,2:1) */
+  --tx-2:#b9c3e2;                /* secundario */
+  --tx-3:#9aa6c8;                /* rótulos, fuentes y créditos (8,4:1) */
+  --ce-tx:#e3ecff;
+  --ce-tx-2:#e9f0ff;
+  --rosa-tx:#d8ccff;             /* rótulo sobre un fondo violeta tenue */
+  --rosa-tx-claro:#ece6ff;
+  --alerta-tx:#ffd58a;
+  --neutro-claro:#eef1fb;
+  --neutro-medio:#8f9abb;
+
+  /* ---------- Derivados (no tocar) ---------- */
+  --noche:rgb(var(--noche-rgb)); --noche-2:rgb(var(--noche-2-rgb)); --noche-3:rgb(var(--noche-3-rgb));
+  --ce:rgb(var(--ce-rgb)); --ce-o:rgb(var(--ce-o-rgb)); --ce-claro:rgb(var(--ce-claro-rgb));
+  --fr:rgb(var(--fr-rgb)); --fr-claro:rgb(var(--fr-claro-rgb));
+  --fu:rgb(var(--fu-rgb)); --fu-claro:rgb(var(--fu-claro-rgb));
+  --p3:rgb(var(--p3-rgb)); --en:rgb(var(--en-rgb)); --gr:rgb(var(--gr-rgb));
+  --linea:rgba(127,150,220,.16);
+  --vidrio:linear-gradient(155deg,rgba(255,255,255,.07),rgba(255,255,255,.018));
+
+  /* ---------- Familias: dos, nunca una tercera ---------- */
+  --titulo:"Space Grotesk",system-ui,sans-serif;
+  --cuerpo:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+
+  /* ---------- Arcos de la esquina: azul y violeta, como el campo ---------- */
+  --arcos:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='430' height='430' fill='none'%3E%3Ccircle cx='430' cy='0' r='176' stroke='%23a24dff' stroke-opacity='.55' stroke-width='3'/%3E%3Ccircle cx='430' cy='0' r='236' stroke='%232a8cff' stroke-opacity='.42' stroke-width='2'/%3E%3Ccircle cx='430' cy='0' r='318' stroke='%23fff' stroke-opacity='.08' stroke-width='1.5'/%3E%3Ccircle cx='430' cy='0' r='404' stroke='%23fff' stroke-opacity='.045'/%3E%3C/svg%3E");
+}

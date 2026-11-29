@@ -534,6 +534,27 @@ function sesionesDe(c, m) {
       ['Busca la norma o el fallo en la fuente oficial (Ley Chile, buscador del Poder Judicial).', 'Autoevaluación de cuatro preguntas. Sin nota: es para ti.']],
   ];
 }
+// Módulos que son una presentación aparte (carpeta curso-N/modulo-M, con el motor de curso-1/comun): el panel los abre y
+// muestra su avance, que la presentación deja en «panel:avance» (curso-1/comun/js/curso.js). Clave: «curso-módulo».
+const MODULO_PROPIO = {
+  '0-0': { url: 'curso-1/modulo-1/', dura: '15 a 20 minutos',
+    que: 'Distinguir un «sistema de IA» de un programa corriente con la definición a la vista, saber de dónde viene esa definición y cuál de los textos que la usan obliga hoy.',
+    como: ['Una presentación de 32 láminas que avanzas a tu ritmo, en el computador o en el teléfono.', 'Preguntas que respondes antes de cada explicación.', 'Una práctica: clasificar cinco programas.', 'Una autoevaluación de cinco preguntas. Sin nota: es para ti.'],
+    pasos: ['Llegar a la mitad de las láminas', 'Llegar a la práctica', 'Terminar la práctica', 'Aprobar la autoevaluación (4 de 5)'] },
+};
+const propioDe = (c, m) => MODULO_PROPIO[`${c}-${m}`];
+function sesionPropia(c, m) {
+  const p = propioDe(c, m), h = hechas(c, m), n = `${c + 1}.${m + 1}`;
+  return `<article class="sesion abierta">
+    <button aria-expanded="true"><span class="nro">${n}</span>Módulo ${n}: ${CURSOS[c][1][m]}<span class="ch">${I(IC.abajo, 18)}</span></button>
+    <div class="cuerpo"><div><div class="in">
+      <h3>Qué vas a lograr</h3><p>${p.que}</p>
+      <h3>Cómo se trabaja</h3><ul>${p.como.map((x) => `<li>${x}</li>`).join('')}</ul>
+      <p style="margin:18px 0 4px"><a class="btn lleno" href="${p.url}">${I(IC.cursos, 18)}${h === 0 ? 'Empezar el módulo' : h === 4 ? 'Volver a ver el módulo' : 'Continuar el módulo'}</a></p>
+      <p style="margin:10px 0 0;font-size:14px;color:var(--texto-2)">${p.dura}. Tu avance se guarda en este navegador.</p>
+    </div></div></div>
+  </article>`;
+}
 function vistaCursos() {
   const [titulo, mods] = CURSOS[cursoActual];
   // Un módulo con lección real (leccion.js) muestra sus cuatro sesiones en vez de las tres de muestra.
@@ -555,7 +576,7 @@ function vistaCursos() {
   <div class="curso">
     <div>
       <div class="mods" role="tablist">${mods.map((t, m) => `<button role="tab" data-m="${m}" aria-selected="${m === moduloActual}" title="${t}">Módulo ${m + 1}<span class="hecho">${hechas(cursoActual, m) === 4 ? '✓' : ''}</span></button>`).join('')}</div>
-      <div class="sesiones">${real ? LECCION.sesiones(cursoActual, moduloActual) : ses.map(([t, obj, como], k) => `
+      <div class="sesiones">${real ? LECCION.sesiones(cursoActual, moduloActual) : propioDe(cursoActual, moduloActual) ? sesionPropia(cursoActual, moduloActual) : ses.map(([t, obj, como], k) => `
         <article class="sesion${k === 0 ? ' abierta' : ''}">
           <button aria-expanded="${k === 0}"><span class="nro">${cursoActual + 1}.${moduloActual + 1}.${k + 1}</span>Sesión ${k + 1}: ${t}<span class="ch">${I(IC.abajo, 18)}</span></button>
           <div class="cuerpo"><div><div class="in">
@@ -573,6 +594,11 @@ function vistaCursos() {
   </div>`;
 }
 function ladoMateriales() {
+  const propio = propioDe(cursoActual, moduloActual);
+  if (propio) return `
+    <h3>El módulo</h3><ul><li><a href="${propio.url}">Presentación del módulo ${cursoActual + 1}.${moduloActual + 1}</a> (${propio.dura})</li></ul>
+    <h3>Dentro de la presentación</h3><ul><li>Práctica: cinco programas, una definición</li><li>Autoevaluación de cinco preguntas</li><li>Referencias, con enlace a cada fuente</li></ul>
+    <p class="muestra" style="margin:14px 0 0">REVISIÓN JURÍDICA PENDIENTE</p>`;
   const t = CURSOS[cursoActual][1][moduloActual], n = `${cursoActual + 1}.${moduloActual + 1}`;
   return `
     <h3>Para ver</h3><ul><li><a href="#video/${cursoActual}-${moduloActual}">Videocápsula ${n} · ${t}</a> (5 min)</li></ul>
@@ -583,6 +609,10 @@ function ladoMateriales() {
 }
 function ladoActividad() {
   const h = hechas(cursoActual, moduloActual);
+  const propio = propioDe(cursoActual, moduloActual);
+  // Un módulo con presentación propia marca sus pasos solo, a medida que se avanza en ella: aquí sólo se muestran.
+  if (propio) return `<p style="margin:0 0 12px;font-size:14px;color:var(--texto-2)">Módulo ${cursoActual + 1}.${moduloActual + 1}: ${h} de 4 pasos. Se marcan solos al avanzar en la presentación.</p>
+    <ul class="checks">${propio.pasos.map((t, k) => `<li><label><input type="checkbox" disabled ${k < h ? 'checked' : ''}><span>${t}</span></label></li>`).join('')}</ul>`;
   return `<p style="margin:0 0 12px;font-size:14px;color:var(--texto-2)">Módulo ${cursoActual + 1}.${moduloActual + 1}: ${h} de 4 pasos.</p>
     <ul class="checks">${TAREAS.map((t, k) => `<li><label><input type="checkbox" data-k="${k}" ${k < h ? 'checked' : ''}><span>${t}<small>${['Sesión 1', 'Sesión 2', 'Sesión 2', 'Sesión 3'][k]}</small></span></label></li>`).join('')}</ul>`;
 }
@@ -1198,3 +1228,7 @@ iniciarEva();
 ruta();
 if (!vista0) bienvenida();
 addEventListener('load', () => (window.requestIdleCallback || setTimeout)(calentarImagenes, { timeout: 2500 }), { once: true });
+
+// Al volver con «atrás» desde una presentación (curso-N/modulo-M) el navegador puede mostrar el panel tal como quedó,
+// con el avance anterior: se vuelve a cargar para leer el avance nuevo.
+window.addEventListener('pageshow', (e) => { if (e.persisted) location.reload(); });
