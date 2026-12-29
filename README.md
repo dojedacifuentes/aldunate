@@ -27,6 +27,8 @@ inspira en el archivo de la comunidad de Figma «Dashboard Instituto UIN»; el c
   avance en `panel:lecciones`). Viene de las lecciones c3-u1 a c3-u4 de eva.derecho. Datos que cambian (vigencia de la
   Ley 21.719, rol 18734-2022, base de Charlotin): revisarlos antes de cada publicación; última revisión, 27-11-2026. Sólo se enlazan
   sitios ya publicados (de EVA y fuentes oficiales, revisados el 28-10-2026). Los textos jurídicos están pendientes de revisión.
+- **Historias de EVA** (`historias/`): páginas propias, enlazadas desde Videocápsulas (`historias-eva.js`). La primera es
+  «Es por el café», sobre la convergencia instrumental. Sus imágenes se declaran en `imagenes.js` y pueden venir de una nube.
 - El escudo aparece siempre completo. Es una reconstrucción del archivo publicado por la Facultad; su uso está pendiente
   de autorización de la Escuela.
 
