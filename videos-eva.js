@@ -1,4 +1,4 @@
-/* EVA en vertical: videos de unos tres minutos alojados en YouTube como «ocultos» (no listados), canal Diego Ojeda.
+/* EVA en vertical: videos cortos alojados en YouTube, canal Diego Ojeda (algunos «ocultos», otros públicos).
    La página sólo carga la portada (img/videos/, WebP de 540 y 360 px). El reproductor se carga al pulsar, en una
    ventana encima de la página, desde youtube-nocookie.com (vercel.json lo permite en frame-src y en nada más). */
 const REELS = [
@@ -28,8 +28,8 @@ const REELS = [
   { id: 'kT7IS1YSqK8', n: 8, t: 'Tu chat, al expediente', dur: '1:25', portada: 'video-08', titulada: true,
     d: 'Lo que le cuentas a una IA puede usarse en tu contra en un juicio: Nueva York 2026, el caso del New York Times contra OpenAI y qué pasa en Chile.',
     alt: 'EVA de frente, con el título «Tu chat, al expediente. Lo que le cuentas a una IA puede usarse en tu contra».' },
-  // 9 a 14: videos públicos del canal (diciembre de 2026). Portadas: sus miniaturas de YouTube, que no traen el título.
-  { id: 'dhzRuem0co0', n: 9, t: 'Custodios del pensamiento', dur: '1:45', portada: 'video-09',
+  // 9 a 14: videos públicos del canal (diciembre de 2026). Portadas: cuadros de cada video, sin el título.
+  { id: 'dhzRuem0co0', n: 9, t: 'Custodios del pensamiento', dur: '1:44', portada: 'video-09',
     d: 'Cada tecnología tuvo quien la acusara de volvernos más tontos: Sócrates y la escritura, un abad y la imprenta, Baudelaire y la fotografía, profesores y calculadoras. ¿Y ahora la IA?',
     alt: 'EVA con vestido azul de época en un estudio de vidrio; detrás, un fotógrafo con una cámara de fuelle.' },
   { id: 'dQ3fFASsFyA', n: 10, t: 'Historia de la IA · Parte 1', dur: '3:02', portada: 'video-10',
@@ -38,12 +38,12 @@ const REELS = [
   { id: 'ZPNMFVzbd48', n: 11, t: 'Historia de la IA · Parte 2', dur: '3:46', portada: 'video-11',
     d: 'De 2017 a 2026: ChatGPT, los trabajadores de Kenia, el agua de Cerrillos, los chips, DeepSeek y los libros pirateados. Todavía no saben qué es la inteligencia, pero saben cuánto vale.',
     alt: 'EVA sirve té en un pabellón junto a un lago, de noche; sobre la mesa, chips y placas de circuitos.' },
-  { id: 'X6NPYE7hHMg', n: 12, t: 'Gemini Notebook, una IA que trabaja con evidencia', dur: '4:33', portada: 'video-12',
+  { id: 'X6NPYE7hHMg', n: 12, t: 'Gemini Notebook, una IA que trabaja con evidencia', dur: '4:32', portada: 'video-12',
     d: 'Qué es RAG y cómo armar una biblioteca propia: buscar fuentes, descartar las malas y abrir cada cita. Una respuesta con citas no es necesariamente una respuesta verdadera.',
     alt: 'EVA de abrigo negro camina por un pasillo de paneles de luz con siluetas detrás del vidrio.' },
-  { id: 'hunkLLyUDgQ', n: 13, t: 'Skill en Gemini', dur: '2:54', portada: 'video-13',
+  { id: 'hunkLLyUDgQ', n: 13, t: 'Skill en Gemini', dur: '2:53', portada: 'video-13',
     d: 'Cómo enseñarle un procedimiento a la IA una sola vez: qué es una skill, cómo crearla en Gemini con una ficha del Código Civil y por qué lo más importante son sus límites.',
-    alt: 'EVA de frente, bajo una grabación de Gemini con la sección «Habilidades» y la habilidad «ficha-de-norma».' },
+    alt: 'EVA de frente, bajo el texto «Cien veces. Cero memoria.».' },
   { id: 'WtFOBEPNQPQ', n: 14, t: 'Tu correo resumido cada mañana con Gemini', dur: '0:46', portada: 'video-14',
     d: 'Cinco pasos para que Gemini te resuma el correo por prioridad cada mañana, diga de qué correo sale cada punto y no envíe ni cambie nada.',
     alt: 'Paso 3 de la guía, «Pide el resumen»: la instrucción escrita en Gemini, con Gmail conectado.' },
@@ -53,7 +53,7 @@ const REELS_PRONTO = (4 - REELS.length % 4) % 4; // lugares marcados para los vi
 function franjaReels() {
   return `
   <section class="reels" aria-labelledby="reels-t">
-    <div class="reels-cab"><h2 id="reels-t">EVA en vertical</h2><p>Videos de unos tres minutos, como un reel. Se cargan sólo cuando los abres.</p></div>
+    <div class="reels-cab"><h2 id="reels-t">EVA en vertical</h2><p>Videos cortos, como un reel. Se cargan sólo cuando los abres.</p></div>
     <div class="reels-fila" id="reels-fila">${REELS.map((r) => `
       <button class="reel${r.titulada ? ' titulada' : ''}" data-reel="${r.id}" aria-haspopup="dialog"${r.titulada ? ` aria-label="Video ${r.n}: ${r.t}, ${r.dur}"` : ''}>
         <img src="img/videos/${r.portada}-540.webp" srcset="img/videos/${r.portada}-360.webp 360w, img/videos/${r.portada}-540.webp 540w" sizes="(max-width: 860px) 46vw, 220px" width="540" height="960" alt="${r.alt}" loading="lazy" decoding="async">
