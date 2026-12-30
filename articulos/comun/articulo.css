@@ -1,0 +1,55 @@
+/* Artículos de EVA. Parte de la hoja de los tutoriales (mismas dos letras, mismos colores, tema claro y oscuro)
+   y la aliviana: es prosa para leer de corrido, así que no hay fichas, rótulos en mayúsculas ni letra de menos de 14 px. */
+body { font-size: 19px; line-height: 1.66; }
+.barra { font-size: 15px; }
+.barra button { font-size: 14px; }
+@media (min-width: 1180px) { .articulo { max-width: 700px; padding-right: 20px; } }
+
+.cabecera { padding: 48px 0 0; border: 0; }
+.rubro { font: 500 15px/1.4 var(--sans); color: var(--acento); margin: 0; }
+h1 { font-size: clamp(34px, 6vw, 54px); line-height: 1.06; letter-spacing: -.018em; margin: 14px 0 16px; }
+.bajada { font-size: 21px; line-height: 1.45; margin-bottom: 24px; }
+.firma-eva { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: center; font: 15px/1.45 var(--sans); color: var(--tinta-2); margin: 0 0 30px; }
+.firma-eva img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+
+h2 { font: 600 28px/1.2 var(--serif); letter-spacing: -.008em; margin: 52px 0 14px; text-wrap: balance; }
+p { margin-bottom: 18px; hyphens: manual; }
+
+figure { margin: 34px 0 36px; }
+figure img { border: 0; border-radius: 6px; }
+figcaption { font: 15px/1.5 var(--sans); margin-top: 10px; }
+
+.remate { margin-top: 30px; }
+.prompt-cab { font-size: 14px; letter-spacing: 0; text-transform: none; }
+.prompt-cab button { font-size: 14px; padding: 7px 11px; }
+.prompt pre { font-size: 15.5px; }
+.prompt.salida pre { font-size: 14.5px; line-height: 1.65; }
+ol.pasos > li { margin-bottom: 18px; }
+ol.pasos .prompt { margin: 10px 0 6px; }
+.bajar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 24px 0 26px; font: 15px/1.5 var(--sans); color: var(--tinta-2); }
+.bajar a { display: inline-block; padding: 12px 18px; border-radius: 8px; background: var(--acento); color: var(--papel); font: 600 16px/1.2 var(--sans); text-decoration: none; }
+.bajar a:hover { background: var(--tinta); }
+
+.fuentes { margin-top: 60px; padding-top: 22px; border-top: 1px solid var(--linea); }
+.fuentes h2 { font-size: 21px; margin: 0 0 14px; }
+.fuentes p { font: 15px/1.55 var(--sans); color: var(--tinta-2); margin-bottom: 10px; padding-left: 1.6em; text-indent: -1.6em; overflow-wrap: anywhere; }
+.nota { font: 15px/1.6 var(--sans); color: var(--tinta-2); margin-top: 26px; }
+.otro { display: grid; grid-template-columns: 132px 1fr; gap: 18px; align-items: center; margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--linea); color: var(--tinta); text-decoration: none; }
+.otro img { width: 132px; height: 88px; object-fit: cover; border-radius: 6px; display: block; }
+.otro span { display: block; font: 15px/1.4 var(--sans); color: var(--tinta-2); margin-bottom: 4px; }
+.otro strong { font: 600 21px/1.25 var(--serif); }
+.otro:hover strong { color: var(--acento); }
+.pie { font-size: 14px; }
+
+a:focus-visible, button:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; border-radius: 4px; }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; }
+  .cabecera { padding-top: 32px; }
+  .bajada { font-size: 19px; }
+  h2 { font-size: 25px; margin-top: 44px; }
+  .otro { grid-template-columns: 96px 1fr; gap: 14px; }
+  .otro img { width: 96px; height: 72px; }
+  .otro strong { font-size: 19px; }
+}
+@media print { .otro, .bajar { display: none; } }

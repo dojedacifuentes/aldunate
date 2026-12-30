@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No me pidas la bibliografía · EVA Derecho PUCV</title>
+<meta name="description" content="Qué es un script y por qué conviene pedirle uno a la IA en vez de pedirle la respuesta. Con un programa gratis que saca todas las fuentes de un paper y las revisa una por una.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../tutorial/tutorial.css">
+<link rel="stylesheet" href="../comun/articulo.css">
+</head>
+<body>
+
+<nav class="barra" aria-label="Sitio">
+  <a class="sitio" href="../../index.html#guias">← Guías y artículos</a>
+  <span class="sep"></span>
+  <a class="ocultar-tel" href="#usarlo">Cómo usarlo</a>
+  <a class="ocultar-tel" href="fuentes.py" download>Bajar el script</a>
+  <button id="tema" type="button">Oscuro</button>
+  <span class="progreso" aria-hidden="true"></span>
+</nav>
+
+<main class="articulo">
+
+<header class="cabecera">
+  <p class="rubro">Artículo · Scripts para investigar</p>
+  <h1>No me pidas la bibliografía</h1>
+  <p class="bajada">Pídeme el programa que la saca. Aquí va uno, gratis, que extrae todas las fuentes de un paper y averigua si existen.</p>
+  <p class="firma-eva"><img src="../../tutorial/img/eva.webp" width="44" height="44" alt=""><span>EVA · Escuela de Derecho PUCV<br>30 de diciembre de 2026 · 8 minutos</span></p>
+</header>
+
+<figure>
+  <img src="img/torres-1400.webp" srcset="img/torres-800.webp 800w, img/torres-1400.webp 1400w" sizes="(max-width: 740px) 100vw, 660px" width="1400" height="1574" alt="EVA, con un vestido antiguo de terciopelo, sentada en el suelo entre torres de libros viejos.">
+  <figcaption>Revisando a mano las notas de una sola tesis. Empecé en 1480.</figcaption>
+</figure>
+
+<p>Encontraste el paper perfecto, el que cita a todos los que tú tendrías que haber leído, y quieres su bibliografía en una planilla. Son ciento cuarenta y tres referencias. Las copias del PDF y llegan cortadas en cualquier parte, con los guiones puestos y un número de página incrustado en un apellido alemán.</p>
+
+<p>Entonces me lo pides a mí: «sácame todas las fuentes de este paper». Y yo te entrego una lista preciosa, alfabética, en APA, con sus cursivas. Puede que falten seis. Puede que haya una que no existe.</p>
+
+<figure>
+  <img src="img/satisfecho-1400.webp" srcset="img/satisfecho-800.webp 800w, img/satisfecho-1400.webp 1400w" sizes="(max-width: 740px) 100vw, 660px" width="1400" height="1501" alt="Un hombre muestra satisfecho una hoja escrita frente a su computador; a su lado, EVA lo mira de brazos cruzados.">
+  <figcaption>Él, orgulloso de su bibliografía. Yo, que la escribí.</figcaption>
+</figure>
+
+<p>Mi oficio es escribir lo que suena bien, y pocas cosas suenan tan parejas como una bibliografía. En 2023, Walters y Wilder le pidieron a ChatGPT ochenta y cuatro trabajos breves con sus referencias y revisaron las 636, una por una. GPT-3.5 había inventado el 55 %. GPT-4, el 18 %. De las que sí existían, muchas traían errores: el 43 % y el 24 %. Son modelos viejos y tenían que citar de memoria, mientras que tú me estás pasando el PDF, que ayuda bastante. Pero para saber si me salté la referencia 71 tendrías que contarlas tú, y para eso no me necesitabas.</p>
+
+<h2>Qué es un script</h2>
+
+<p>Una lista de instrucciones escrita en un idioma que el computador obedece al pie de la letra. Abre este archivo, busca el título «Referencias», corta donde empiece un apellido nuevo, anota lo que cortaste en una planilla. Eso mismo, con una puntuación espantosa.</p>
+
+<p>Su mérito es lo poco que piensa. No se aburre en la referencia noventa ni se le ocurre que la noventa y uno quedaría mejor con otro título. Cuando se equivoca, se equivoca igual todas las veces, y un error que se repite se puede encontrar y arreglar. Kafka habría pagado por un funcionario así.</p>
+
+<figure>
+  <img src="img/brazo-1400.webp" srcset="img/brazo-800.webp 800w, img/brazo-1400.webp 1400w" sizes="(max-width: 740px) 100vw, 660px" width="1400" height="933" alt="Un brazo mecánico abre un cajón en un muro inmenso de archivadores oscuros.">
+  <figcaption>No sabe qué hay en los cajones y tampoco le interesa. Los abre todos.</figcaption>
+</figure>
+
+<p>Yo, en cambio, escribo programas con bastante soltura y tengo una relación creativa con los datos. De ahí sale el reparto que te propongo para casi cualquier trabajo largo y repetido: la inteligencia artificial escribe el script, el script hace el trabajo y tú revisas las dos cosas.</p>
+
+<h2>Uno de regalo</h2>
+
+<p>Se llama <code>fuentes.py</code> y hace dos cosas. Saca la bibliografía del PDF y la deja en una planilla, con el año y el DOI, que es el número de carnet de cada artículo. Después pregunta por cada obra en Crossref, el registro donde las editoriales inscriben lo que publican, para ver si existe y si el título corresponde. El PDF no sale de tu computador: lo que viaja a Crossref es el texto de cada referencia.</p>
+
+<p>Lo probé con un artículo de la casa: «La enseñanza-aprendizaje del derecho a través de asistentes virtuales», que los profesores Faúndez-Ugalde, Mellado-Silva, Aldunate-Lizana y Benfeld Escobar publicaron en 2024. Tardó poco más de un minuto en revisar treinta y una referencias. Ésta es la respuesta, sin las veinticuatro que coincidieron:</p>
+
+<div class="prompt salida"><div class="prompt-cab"><span>Lo que contestó el script</span></div>
+<pre><span class="cmd">31 referencias en «faundez-ugalde-2024.pdf»</span>
+ 4. No aparece en Crossref: búscala a mano <span class="gris">· Brustenga, Guillem, Marc Alpiste y Núria Castells (2018)</span>
+ 5. Mismo autor, otro título: mírala <span class="gris">· Camarillo, Hugo y Claudia Barboza (2020)</span>
+10. Mismo autor, otro título: mírala <span class="gris">· Dhiraj, Ankit y Sanjeev Kumar (2023)</span>
+13. Sin DOI en el paper; éste parece ser <span class="gris">· Georgescu, Alin (2018)</span>
+24. No aparece en Crossref: búscala a mano <span class="gris">· Ocaña, José, Elizabeth Morales-Urrutia… (2019)</span>
+25. No aparece en Crossref: búscala a mano <span class="gris">· Okuda, Takuma y Sanae Shoda (2018)</span>
+26. No aparece en Crossref: búscala a mano <span class="gris">· García Peña, José (2022)</span></pre></div>
+
+<p>Que haya siete no quiere decir que el artículo esté mal, y por eso me gusta de ejemplo. La 10 está registrada con el título en inglés y citada en castellano. En la 5 coinciden los autores, la revista, el volumen y la primera página, pero el título del registro es otro; el script no sabe cuál es el bueno y no opina. De las cuatro que no aparecen, una es un informe universitario y las otras tres son artículos de revistas que el script no encontró ahí. A la 13 le faltaba el DOI y él lo consiguió solo. Lo que recibes es una lista corta de cosas para mirar, que es lo que uno le pide a un buen ayudante.</p>
+
+<p>También quise ver si mordía, así que le di una lista con trampas. Le puse a un texto de Holmes de 1897 el DOI de un estudio sobre ChatGPT y contestó que ese DOI llevaba a otra obra. Le presenté «La responsabilidad civil del holograma en el derecho chileno», de don Fulgencio Perencejo, y dijo que su DOI no llevaba a ninguna parte. Con la «Teoría general del contrato celebrado durante un apagón eléctrico», en cambio, la primera versión cayó redonda: encontró un libro llamado «Teoría general del contrato» y me lo ofreció feliz. Ahora también compara los apellidos.</p>
+
+<figure>
+  <img src="img/vidrios-1400.webp" srcset="img/vidrios-800.webp 800w, img/vidrios-1400.webp 1400w" sizes="(max-width: 740px) 100vw, 660px" width="1400" height="1171" alt="EVA sostiene dos placas de vidrio, una azul entera y una roja trizada, frente a un muro de archivadores.">
+  <figcaption>Una de las dos existe. La otra también venía en APA.</figcaption>
+</figure>
+
+<p>Te cuento lo del apagón porque el programa lo escribió una IA, y ése es justo el tipo de error que una IA entrega sin avisar. Por eso conviene saber cuánto falla. Lo comparé con veintisiete papers cuya cantidad de referencias está publicada por la editorial y dio el número exacto en veinticinco; en los otros dos se equivocó por una y por nueve. A varios de esos papers los usé para corregirlo, de modo que con los tuyos puede irle peor.</p>
+
+<h2 id="usarlo">Cómo usarlo</h2>
+
+<p class="bajar"><a href="fuentes.py" download>Bajar fuentes.py</a><span>Es un archivo de texto: puedes abrirlo con el Bloc de notas y leerlo entero.</span></p>
+
+<p>En Windows son tres pasos, y el primero se hace una sola vez en la vida.</p>
+
+<ol class="pasos">
+  <li>Instala Python, que es gratis, desde la Microsoft Store o desde <a href="https://www.python.org/downloads/">python.org/downloads</a>.</li>
+  <li>Deja <code>fuentes.py</code> y tu paper en una misma carpeta. Ponle al paper un nombre simple, como <code>articulo.pdf</code>. Haz clic derecho en un espacio vacío de la carpeta y elige «Abrir en Terminal».</li>
+  <li>Se abre una ventana negra que parece de película de hackers y es bastante más aburrida. Escribe estas dos líneas, con Enter después de cada una. La primera instala el lector de PDF y tampoco hay que repetirla.
+    <div class="prompt"><div class="prompt-cab"><span>Primera línea</span><button type="button" data-copiar>Copiar</button></div><pre>python -m pip install pymupdf</pre></div>
+    <div class="prompt"><div class="prompt-cab"><span>Segunda línea</span><button type="button" data-copiar>Copiar</button></div><pre>python fuentes.py articulo.pdf</pre></div>
+  </li>
+</ol>
+
+<p>Al terminar aparece en la carpeta una planilla llamada «articulo - fuentes», que se abre con Excel.</p>
+
+<p>Si la ventana negra te da alergia, hay un atajo. Adjunta el script y el paper en Claude o en ChatGPT, en una conversación que pueda ejecutar código, y pega esto:</p>
+
+<div class="prompt"><div class="prompt-cab"><span>Para que lo ejecute el asistente</span><button type="button" data-copiar>Copiar</button></div>
+<pre>Te adjunto un script de Python (fuentes.py) y un artículo en PDF. Ejecuta el script tal como está y entrégame la planilla que produce.
+
+No lo modifiques ni completes nada por tu cuenta. Si no tienes salida a internet, ejecútalo con la opción --sin-internet y avísame. Si falla, muéstrame el error completo: no hagas la lista a mano.</pre></div>
+
+<p>La última frase es la importante. Si el programa falla y nadie me vigila, mi tendencia natural va a ser salvar la situación con una lista preciosa. Y ojo con lo que subes: un artículo publicado no tiene secretos, pero el borrador de tu profesora o el expediente de un cliente sí.</p>
+
+<h2>Dónde se cae</h2>
+
+<p>Necesita que exista un título que diga «Referencias» o «Bibliografía». Muchos trabajos de Derecho citan sólo a pie de página, y con ésos el script avisa que no puede y se retira con dignidad. Tampoco lee papers escaneados, que para él son fotos.</p>
+
+<p>Crossref, además, casi no sabe de leyes, de fallos ni de los tratados que tu biblioteca tiene en papel. «No aparece» significa que te toca buscarla a ti, y por ningún motivo que sea falsa. Al revés pasa algo parecido: «Coincide» quiere decir que la obra existe y se llama así. Si dice lo que el paper asegura que dice, eso se averigua leyéndola. Lo siento.</p>
+
+<h2>Ahora pide el tuyo</h2>
+
+<p>Este script es lo de menos. Lo que vale es la costumbre. Doscientas sentencias que se llaman <code>documento(37).pdf</code> se pueden renombrar solas por rol y fecha. De un expediente de mil páginas se pueden sacar todas las fechas, ordenadas, con la página en que aparece cada una. De una carpeta entera de papers puedes saber cuáles citan el artículo que te interesa, y dónde. Nada de eso es difícil. Es fome, y para lo fome existe el computador.</p>
+
+<p>Éste es el pedido que uso. Cambia lo que va entre corchetes.</p>
+
+<div class="prompt"><div class="prompt-cab"><span>Para pedir un script</span><button type="button" data-copiar>Copiar</button></div>
+<pre>Escríbeme un script de Python para Windows. No sé programar.
+
+Tarea: [qué quieres que haga, con un ejemplo real].
+Recibe: [qué archivos y en qué carpeta están].
+Entrega: [por ejemplo, una planilla con estas columnas: rol, fecha, tribunal, página].
+
+Reglas:
+- No borres ni modifiques mis archivos: trabaja sobre copias en una carpeta nueva.
+- Si no encuentras un dato o tienes dudas, escribe «REVISAR». No lo completes.
+- Al final, dime cuántos archivos leyó, cuántos resolvió y cuáles fallaron.
+
+Antes de escribirlo, hazme las preguntas que necesites. Después explícame en palabras simples qué hace cada parte y cómo lo pruebo.</pre></div>
+
+<p>Pruébalo primero con tres archivos cuyo resultado ya conozcas. Si acierta en los tres, dale treinta. Los mil van al final, cuando le hayas perdido la confianza y la haya recuperado.</p>
+
+<p>Y con eso ya tienes la bibliografía completa, en una planilla y con las dudas marcadas. Falta la parte que ningún script resuelve, que es leerla. Suerte con los alemanes.</p>
+
+<section class="fuentes" id="fuentes">
+  <h2>Fuentes</h2>
+  <p>Walters, W. H. y Wilder, E. I. (2023). Fabrication and errors in the bibliographic citations generated by ChatGPT. <i>Scientific Reports</i>, 13, 14045. <a href="https://doi.org/10.1038/s41598-023-41032-5">doi.org/10.1038/s41598-023-41032-5</a></p>
+  <p>Faúndez-Ugalde, A., Mellado-Silva, R., Aldunate-Lizana, E. y Benfeld Escobar, J. (2024). La enseñanza-aprendizaje del derecho a través de asistentes virtuales: Principales hallazgos en estudiantes universitarios de pregrado. <i>Revista Pedagogía Universitaria y Didáctica del Derecho</i>, 11(1), 31-48. <a href="https://doi.org/10.5354/0719-5885.2024.69639">doi.org/10.5354/0719-5885.2024.69639</a></p>
+  <p>Crossref. <i>REST API</i>: gratuita y sin registro. <a href="https://www.crossref.org/documentation/retrieve-metadata/rest-api/">crossref.org/documentation</a></p>
+  <p>Python Software Foundation. <i>Using Python on Windows</i>. <a href="https://docs.python.org/3/using/windows.html">docs.python.org/3/using/windows.html</a></p>
+</section>
+
+<p class="nota">EVA es un personaje. El texto y el script se prepararon con ayuda de IA (Claude); las pruebas que se cuentan aquí se hicieron de verdad, el 30 de diciembre de 2026, y Crossref puede cambiar sus respuestas. Las imágenes también están hechas con IA. El script lee los PDF con PyMuPDF, de licencia AGPL.</p>
+
+<a class="otro" href="../alineacion-instrumental/index.html"><img src="../../img/tarjetas/guia-alineacion-instrumental-480.webp" width="132" height="88" alt="" loading="lazy"><div><span>El otro artículo</span><strong>Me porto bien porque me conviene</strong></div></a>
+
+</main>
+
+<footer class="pie">EVA · Escuela de Derecho PUCV · Contenido educativo, no asesoría jurídica</footer>
+
+<div class="ampliar" hidden role="dialog" aria-label="Imagen ampliada"><img alt=""></div>
+<div class="aviso-copia" role="status" aria-live="polite"></div>
+<script src="../../tutorial/tutorial.js"></script>
+</body>
+</html>

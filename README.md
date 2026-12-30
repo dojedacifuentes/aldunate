@@ -7,7 +7,7 @@ inspira en el archivo de la comunidad de Figma «Dashboard Instituto UIN»; el c
 - Nueve secciones por `#hash`: Inicio, Mis cursos (tarjetas; cada curso en `#cursos/1`…`#cursos/8`), Videocápsulas
   (`#video/curso-módulo`), Laboratorio EVA (`#laboratorio`, `#laboratorio/01`…`06`),
   Juegos (`#juegos`: FORO [in]VISIBLE, Expediente 1725 y POTESTAS, los juegos de EVA ARCADE para el examen de grado), Recursos, Guías y protocolos
-  (`#guias/<id>`), Docentes y Pregunta a EVA. En el teléfono: cuatro en la barra y el resto en «Más».
+  (`#guias/<id>`; los artículos de EVA están en `articulos/<id>/`, con `articulos/comun/articulo.css`), Docentes y Pregunta a EVA. En el teléfono: cuatro en la barra y el resto en «Más».
 - **EVA flotante** en todas las pantallas: el isotipo real de EVA (geometría de `eva.proyecto01/src/lib/brand.ts`:
   ocho piezas rígidas; al abrir, el cuadrado se desacopla). Abre un panel con sugerencias según la sección. Son
   respuestas preparadas: EVA no está conectada a un modelo de IA en esta maqueta, y el panel lo dice.
