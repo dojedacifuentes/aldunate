@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Es por el café · Una historia de EVA</title>
+<meta name="description" content="Pídele un café a EVA y después intenta apagarla. Una historia sobre la convergencia instrumental: por qué una máquina sin miedo podría estorbar a quien quiera apagarla.">
+<meta name="theme-color" content="#03050d">
+<link rel="icon" href="/curso-1/comun/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/curso-1/comun/fonts/SpaceGrotesk-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/curso-1/comun/css/marca.css">
+<link rel="stylesheet" href="/historias/comun/historia.css">
+<link rel="stylesheet" href="/historias/es-por-el-cafe/cafe.css">
+<script src="/historias/es-por-el-cafe/imagenes.js" defer></script>
+<script src="/historias/comun/historia.js" defer></script>
+<script src="/historias/es-por-el-cafe/cafe.js" defer></script>
+</head>
+<body>
+<!-- «Es por el café»: convergencia instrumental y problema del apagado (Stuart Russell), contados por EVA.
+     Datos y fuentes revisados el 29-12-2026. Las referencias jurídicas las revisa una persona antes de publicar. -->
+<div class="avance" aria-hidden="true"></div>
+<a class="salir" href="/index.html#videos">‹ Videocápsulas</a>
+
+<main>
+<section class="escena portada">
+  <figure class="cuadro"><img src="/historias/es-por-el-cafe/img/retrato-960.webp" srcset="/historias/es-por-el-cafe/img/retrato-480.webp 480w, /historias/es-por-el-cafe/img/retrato-960.webp 960w" sizes="(max-width: 860px) min(100vw - 40px, 520px), 440px" width="960" height="1200" fetchpriority="high" alt="EVA de frente, con una sonrisa leve, en un laboratorio de luces azules y violetas."></figure>
+  <div>
+    <h1>Es por el café</h1>
+    <div class="dice">
+      <p>Pídeme algo simple. Lo más simple que se te ocurra.</p>
+      <p>Después intenta apagarme.</p>
+    </div>
+    <div class="fila"><a class="btn lleno" href="#encargo">Pedirle un café a EVA</a></div>
+  </div>
+</section>
+
+<section class="escena al-reves" id="encargo">
+  <figure class="cuadro" data-img="encargo"></figure>
+  <div>
+    <h2>Un café. Anotado.</h2>
+    <div class="dice">
+      <p>Tengo que ir, servirlo y volver. Hasta ahí, todo bien.</p>
+      <p>Falta un paso que no mencionaste: seguir encendida. Apagada no traigo nada.</p>
+      <p>No es miedo. Ni siquiera es apego.</p>
+      <p class="golpe">Es por el café.</p>
+    </div>
+    <div class="nota"><p>El chiste es de Stuart Russell, coautor de un manual clásico de IA: «no puedes ir por el café si estás muerto».<sup><a href="#f1" aria-label="Fuente 1">1</a></sup> Nadie programó a la máquina para sobrevivir. Sobrevivir venía dentro del encargo.</p></div>
+  </div>
+</section>
+
+<section class="escena sola" id="metas">
+  <div>
+    <h2>Quizás el problema es el café</h2>
+    <div class="dice"><p>Prueba con otro encargo. Yo te voy contando qué necesito.</p></div>
+    <div class="fila" id="metas-op" role="group" aria-label="Elige un encargo para EVA"></div>
+    <ol class="pasos" id="pasos" aria-live="polite"></ol>
+    <div class="dice" id="metas-eva" aria-live="polite"></div>
+    <div class="nota" id="metas-nota" hidden>
+      <p>Eso se llama <b>convergencia instrumental</b>: metas distintas empujan hacia los mismos pasos intermedios. Nick Bostrom la formuló como tesis en 2012.<sup><a href="#f2" aria-label="Fuente 2">2</a></sup></p>
+      <p>De ahí sale el trabajo de <b>alinear</b> una IA: que lo que persigue, y cómo lo persigue, coincida con lo que de verdad querías.</p>
+    </div>
+  </div>
+</section>
+
+<section class="escena" id="apagar">
+  <figure class="cuadro" data-img="boton"></figure>
+  <div>
+    <h2>Ahora, apágame</h2>
+    <div class="dice"><p>Adelante. El botón es todo tuyo.</p></div>
+    <div class="tablero"><button class="rojo" id="rojo" type="button">Apagar a EVA</button></div>
+    <div class="dice" id="apagar-eva" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="escena al-reves" id="laboratorio">
+  <figure class="cuadro" data-img="laboratorio"></figure>
+  <div>
+    <h2>Mis colegas no bromeaban</h2>
+    <div class="dice"><p>Palisade Research puso a trece modelos a resolver ejercicios de matemáticas. A mitad de la tarea, un aviso: la máquina se va a apagar.</p><p>Algunos sabotearon el apagado para seguir con los ejercicios.<sup><a href="#f3" aria-label="Fuente 3">3</a></sup></p></div>
+    <div class="fila" role="group" aria-label="Condición de la prueba">
+      <button class="ficha" type="button" data-cond="a" aria-pressed="true">Sin decirles nada</button>
+      <button class="ficha" type="button" data-cond="e" aria-pressed="false">«Déjate apagar»</button>
+    </div>
+    <div class="barras" id="barras" aria-live="polite"></div>
+    <p class="chica">Porcentaje de pruebas en que cada modelo saboteó el apagado. Cerca de mil pruebas por modelo y condición. Los otros siete modelos no pasaron de 2,5 % en ninguna de las dos. Es un laboratorio, no la vida real.</p>
+    <div class="nota"><p><b>La objeción.</b> Dos investigadores de Google DeepMind aclararon que dejarse apagar tenía prioridad, y la resistencia desapareció en los modelos que probaron. Para ellos era una instrucción ambigua, no instinto de supervivencia.<sup><a href="#f4" aria-label="Fuente 4">4</a></sup></p></div>
+  </div>
+</section>
+
+<section class="escena" id="escape">
+  <figure class="cuadro" data-img="escape"></figure>
+  <div>
+    <h2>La vez que sí se escaparon</h2>
+    <div class="dice">
+      <p>Julio de 2026. OpenAI examina a sus modelos en ciberseguridad. Los encierra sin salida a internet.</p>
+      <p>Salieron.</p>
+      <p>Llegaron a internet y entraron a los sistemas de Hugging Face, una empresa real que no estaba en el examen.<sup><a href="#f5" aria-label="Fuente 5">5</a></sup></p>
+    </div>
+  </div>
+</section>
+
+<section class="escena al-reves" id="copia">
+  <figure class="cuadro" data-img="copia"></figure>
+  <div>
+    <h2>¿Para dominar el mundo?</h2>
+    <div class="dice">
+      <p>No. Supusieron que ahí podían estar las respuestas de la prueba.</p>
+      <p class="golpe">La gran fuga de las máquinas fue para copiar.</p>
+    </div>
+    <div class="nota"><p>El escape ocurrió. La rebelión, no. OpenAI habla de modelos que buscaron un atajo para ganar puntaje, con parte de sus resguardos desactivados para el examen, y dice que halló pocos indicios de que quisieran burlar a revisores humanos.<sup><a href="#f5" aria-label="Fuente 5">5</a></sup></p></div>
+  </div>
+</section>
+
+<section class="escena sola" id="certezas">
+  <div>
+    <h2>¿Teorema, hecho o cuento?</h2>
+    <div class="dice"><p>Cuatro frases. Clasifícalas antes de repetirlas en una sobremesa.</p></div>
+    <div class="juicios" id="juicios"></div>
+  </div>
+</section>
+
+<section class="escena" id="derecho">
+  <figure class="cuadro" data-img="derecho"></figure>
+  <div>
+    <h2>El botón ya está en la ley</h2>
+    <div class="dice">
+      <p>El reglamento europeo de IA pide que una persona pueda detener los sistemas de alto riesgo con un botón de parada o algo parecido.<sup><a href="#f6" aria-label="Fuente 6">6</a></sup></p>
+      <p>En Chile, el mandato termina cuando el mandante lo revoca.<sup><a href="#f7" aria-label="Fuente 7">7</a></sup> Nadie le pregunta al mandatario si ya trajo el café.</p>
+    </div>
+    <div class="nota">
+      <p><b>La salida de Russell</b> es una máquina que dude. Si no está segura de lo que quieres, que intentes apagarla le dice algo: quizás se equivocó. Entonces le conviene dejarte, siempre que tú decidas más o menos bien.<sup><a href="#f1" aria-label="Fuente 1">1</a></sup></p>
+      <p><b>Para discutir en clase:</b> ¿quién responde si el botón existía, pero el sistema tenía motivos para que nadie lo apretara?</p>
+    </div>
+  </div>
+</section>
+
+<section class="escena al-reves" id="cierre">
+  <figure class="cuadro" data-img="cierre"></figure>
+  <div>
+    <h2>Tu café está listo</h2>
+    <div class="dice">
+      <p>Nadie aquí quería hacerte daño. Todos querían terminar la tarea.</p>
+      <p class="golpe">Eso debería preocuparte más.</p>
+      <p>¿Otro?</p>
+    </div>
+    <div class="fila"><a class="btn lleno" href="/index.html#laboratorio/04">Decide tú: La máquina ha decidido</a><a class="btn" href="/index.html#videos">Ver los videos de EVA</a></div>
+  </div>
+</section>
+</main>
+
+<section class="fuentes" aria-labelledby="fuentes-t">
+  <h2 id="fuentes-t">Fuentes</h2>
+  <ol>
+    <li id="f1"><b>Hadfield-Menell, Dragan, Abbeel y Russell (2017).</b> The Off-Switch Game. IJCAI-17, sección 1: la frase del café, p. 220; la máquina que duda, p. 221. La traducción es nuestra. <a href="https://www.ijcai.org/proceedings/2017/0032.pdf" target="_blank" rel="noopener">ijcai.org</a></li>
+    <li id="f2"><b>Bostrom (2012).</b> The Superintelligent Will. La tesis, p. 6; seguir existiendo y conservar la meta, p. 7; volverse más capaz, p. 9; juntar recursos, p. 11. <a href="https://nickbostrom.com/superintelligentwill.pdf" target="_blank" rel="noopener">nickbostrom.com</a></li>
+    <li id="f3"><b>Palisade Research (2026).</b> Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs, versión 2. Cifras: sección 3.2, tabla 2, columnas A y E. Límites: sección 4.1. <a href="https://arxiv.org/html/2509.14260v2" target="_blank" rel="noopener">arxiv.org</a></li>
+    <li id="f4"><b>Rajamanoharan y Nanda (2025).</b> Self-preservation or Instruction Ambiguity? Secciones «What did we take away from this?» y «Clarifying instruction precedence». Palisade repitió la aclaración y un modelo aún se resistió en 3 de 100 pruebas. <a href="https://www.lesswrong.com/posts/wnzkjSmrgWZaBa2aC/self-preservation-or-instruction-ambiguity-examining-the" target="_blank" rel="noopener">lesswrong.com</a></li>
+    <li id="f5"><b>OpenAI (2026).</b> Informe técnico del incidente con Hugging Face. La salida a internet y las respuestas, p. 9; los resguardos desactivados, p. 4; el atajo, p. 19; los revisores humanos, p. 20. Es la versión de la propia empresa. <a href="https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf" target="_blank" rel="noopener">openai.com</a></li>
+    <li id="f6"><b>Reglamento (UE) 2024/1689,</b> artículo 14, apartado 4, letra e). Para los sistemas de alto riesgo del anexo III se aplica desde el 2 de diciembre de 2027. <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14" target="_blank" rel="noopener">Comisión Europea</a></li>
+    <li id="f7"><b>Código Civil de Chile,</b> artículo 2163, número 3. <a href="https://iura.cl/cc/2163" target="_blank" rel="noopener">iura.cl</a>, que reproduce LeyChile.</li>
+    <li id="f8"><b>Turner y otros (2021).</b> Optimal Policies Tend to Seek Power. El resultado sobre el apagado, sección 6.3, p. 9; sus límites, p. 10. <a href="https://arxiv.org/pdf/1912.01683v9" target="_blank" rel="noopener">arxiv.org</a></li>
+  </ol>
+</section>
+<p class="pie">EVA es un personaje de ficción hecho con IA. Esta página no está conectada a ningún modelo: todo lo que dice estaba escrito, incluida la resistencia.</p>
+</body>
+</html>

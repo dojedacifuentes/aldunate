@@ -1,0 +1,62 @@
+/* HISTORIAS DE EVA · páginas propias, una por historia, con la identidad de EVA (../../curso-1/comun/css/marca.css trae
+   los colores y las letras). Cada escena es una imagen vertical 4:5 y su texto al lado; en el teléfono, una bajo otra. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#03050d}
+body{margin:0;background:#03050d;color:var(--tx);font:400 18px/1.55 var(--cuerpo);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--ce-claro)}
+:focus-visible{outline:3px solid var(--ce-claro);outline-offset:3px}
+.salir{position:absolute;left:16px;top:14px;z-index:5;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;
+  font:500 14px/1 var(--mono);color:var(--tx-2);text-decoration:none;background:rgba(var(--noche-2-rgb),.86);border:1px solid var(--linea)}
+.salir:hover{color:#fff;border-color:rgba(var(--ce-rgb),.6)}
+.avance{position:fixed;left:0;top:0;z-index:6;width:100%;height:3px;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#2a8cff,#5a60ff,#a24dff)}
+
+.escena{display:grid;grid-template-columns:minmax(0,440px) minmax(0,560px);gap:clamp(28px,5vw,72px);justify-content:center;align-items:center;
+  min-height:92vh;padding:clamp(48px,8vh,96px) 24px;border-bottom:1px solid var(--linea)}
+.escena.al-reves{grid-template-columns:minmax(0,560px) minmax(0,440px)}
+.escena.al-reves .cuadro{order:2}
+.escena.sola{grid-template-columns:minmax(0,760px)}
+.cuadro{position:relative;margin:0;width:min(100%,68vh);min-width:min(100%,300px);justify-self:center;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:rgb(var(--noche-2-rgb));border:1px solid var(--linea)}
+.cuadro img{display:block;width:100%;height:100%;object-fit:cover}
+.cuadro.falta{display:grid;place-content:center;justify-items:center;gap:16px;padding:32px;text-align:center;border:1.5px dashed rgba(var(--ce-rgb),.45);
+  background:radial-gradient(circle at 50% 38%,rgba(var(--fr-rgb),.16),transparent 62%),rgb(var(--noche-2-rgb))}
+.cuadro.falta img{width:44px;height:auto;object-fit:contain;opacity:.9}
+.cuadro.falta b{font:600 14px/1.4 var(--mono);color:var(--ce-claro)}
+.cuadro.falta span{max-width:26ch;font-size:16px;line-height:1.45;color:var(--tx-2)}
+
+.eti{margin:0 0 12px;font:600 14px/1.4 var(--mono);color:var(--ce-claro)}
+h1,h2{margin:0;font-family:var(--titulo);font-weight:700;letter-spacing:-.02em;color:#fff;text-wrap:balance}
+h1{font-size:clamp(46px,7vw,84px);line-height:1}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.1}
+.dice{margin:22px 0 0;display:grid;gap:14px;font-size:clamp(19px,1.6vw,22px);line-height:1.45}
+.dice p{margin:0}
+.dice .golpe{color:#fff;font-weight:700}
+.nota{margin:26px 0 0;padding:14px 18px;border-left:3px solid var(--fr);border-radius:4px 14px 14px 4px;background:rgba(255,255,255,.035);font-size:16px;line-height:1.5;color:var(--tx-2)}
+.nota b{color:#fff}
+.nota p{margin:0}.nota p+p{margin-top:8px}
+sup a{font:600 12px/1 var(--mono);text-decoration:none;padding:6px 3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid rgba(var(--ce-rgb),.55);background:transparent;color:#fff;font-weight:500;text-decoration:none;transition:background .2s,border-color .2s}
+.btn:hover{background:rgba(var(--ce-rgb),.16)}
+.btn.lleno{border-color:transparent;background:linear-gradient(90deg,#1a70e0,#5a4be8,#8a35e0)}
+.btn.lleno:hover{filter:brightness(1.12)}
+.fila{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.ficha{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--linea);background:rgba(255,255,255,.04);font-size:16px;color:var(--tx)}
+.ficha:hover{border-color:rgba(var(--ce-rgb),.6)}
+.ficha[aria-pressed="true"]{border-color:var(--ce-claro);background:rgba(var(--ce-rgb),.22);color:#fff}
+
+.fuentes{max-width:808px;margin:0 auto;padding:64px 24px 40px}
+.fuentes ol{margin:20px 0 0;padding-left:26px;display:grid;gap:14px;font-size:16px;line-height:1.5;color:var(--tx-2)}
+.fuentes li:target{color:#fff}
+.fuentes li b{color:var(--tx)}
+.pie{max-width:808px;margin:0 auto;padding:0 24px 64px;font-size:15px;color:var(--tx-3)}
+
+@media (max-width:860px){
+  .escena,.escena.sola,.escena.al-reves{grid-template-columns:minmax(0,520px);min-height:0;padding:44px 20px 52px;gap:26px}
+  .escena.al-reves .cuadro{order:0}
+  .cuadro{width:100%}
+  .portada{padding-top:76px}
+  .portada .cuadro{aspect-ratio:1/1}
+  .portada .cuadro img{object-position:50% 20%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}

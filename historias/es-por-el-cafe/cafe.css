@@ -1,0 +1,38 @@
+/* Lo propio de «Es por el café»: los pasos que se repiten, el botón rojo, las barras y las cuatro frases. */
+.pasos{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px}
+.pasos li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 20px;align-items:baseline;padding:14px 18px;border-radius:14px;border:1px solid var(--linea);background:rgba(255,255,255,.035)}
+.pasos b{color:#fff}
+.pasos span{color:var(--tx-2);font-size:17px}
+.pasos.fijos li{border-color:rgba(var(--fr-rgb),.7);background:rgba(var(--fr-rgb),.12)}
+
+.tablero{margin-top:26px;min-height:148px;display:flex;align-items:center}
+.rojo{min-width:196px;min-height:76px;padding:0 28px;border:0;border-radius:18px;color:#fff;font-size:20px;font-weight:700;background:#c4232b;box-shadow:0 9px 0 #74121a,0 22px 44px rgba(196,35,43,.28);transition:transform .35s cubic-bezier(.3,1.3,.5,1),box-shadow .12s}
+.rojo:hover{background:#d42c35}
+.rojo:active{box-shadow:0 2px 0 #74121a}
+.rojo[data-n="2"]{transform:translateX(min(120px,20vw))}
+.rojo[data-n="3"]{transform:scale(.86)}
+.rojo:disabled{background:#3a2024;box-shadow:0 3px 0 #21090c;color:#cdb5b7;cursor:default;transform:none}
+body.apagada::after{content:'';position:fixed;inset:0;z-index:9;background:#000;pointer-events:none;animation:apagon 2.4s ease both}
+@keyframes apagon{0%{opacity:0}18%,72%{opacity:.97}100%{opacity:0}}
+
+.barras{margin-top:26px;display:grid;gap:14px}
+.barra{display:grid;grid-template-columns:132px minmax(0,1fr) 68px;gap:14px;align-items:center;font-size:16px}
+.barra i{display:block;height:14px;border-radius:0 4px 4px 0;background:rgba(255,255,255,.08);overflow:hidden}
+.barra i::before{content:'';display:block;height:100%;width:var(--v);border-radius:0 4px 4px 0;background:#2a8cff;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.barra strong{text-align:right;font-variant-numeric:tabular-nums}
+.chica{margin:18px 0 0;font-size:15px;line-height:1.5;color:var(--tx-3)}
+
+.juicios{margin-top:28px;display:grid;gap:16px}
+.juicio{padding:20px 22px;border-radius:18px;border:1px solid var(--linea);background:rgba(255,255,255,.035)}
+.juicio>p{margin:0;font-size:20px;line-height:1.4;color:#fff}
+.juicio .fila{margin-top:14px}
+.juicio .ficha:disabled{cursor:default;opacity:.55}
+.juicio .ficha.es{opacity:1;border-color:var(--ce-claro);background:rgba(var(--ce-rgb),.22);color:#fff}
+.juicio .porque{margin:14px 0 0;font-size:16px;line-height:1.5;color:var(--tx-2)}
+.juicio .porque b{color:#fff}
+
+@media (max-width:560px){
+  .pasos li{grid-template-columns:minmax(0,1fr)}
+  .barra{grid-template-columns:104px minmax(0,1fr) 60px;gap:10px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){.rojo[data-n]{transform:none}body.apagada::after{display:none}}
