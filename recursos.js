@@ -59,6 +59,7 @@ const IMG_ALT = {
   'lab-06': 'Una sala de audiencias en miniatura con un chip en el banquillo, bajo un foco.',
   'guia-verificar-cita': 'Una lupa de inspección escanea con un láser rojo una cita y la une a uno de los tomos oficiales.',
   'guia-claude-notebook': 'Captura real de Gemini Notebook: una cita abierta muestra el pasaje del artículo 30 de la ley de datos personales.',
+  'guia-juez-con-hambre': 'EVA, de camisa blanca y corbata, sola en la cabecera de una mesa de reuniones llena de expedientes.',
   'guia-inteligencia-sin-comprension': 'EVA, con un traje gris de los años cincuenta, en un despacho de madera junto a una lámpara encendida.',
   'guia-alineacion-instrumental': 'EVA, de noche en una oficina vacía, saca una billetera de un abrigo ajeno y pide silencio con un dedo.',
   'guia-sacar-las-fuentes': 'EVA, con un vestido antiguo, sentada en el suelo entre torres de libros viejos.',
@@ -280,6 +281,7 @@ function vistaJuegos() {
 /* ---------- Guías, protocolos y tutoriales ----------
    Textos de muestra escritos para la maqueta. Revisión jurídica pendiente. */
 const GUIAS = [
+  { id: 'juez-con-hambre', tipo: 'Artículo', t: 'Yo no almuerzo', d: 'Un estudio famoso dice que los jueces con hambre niegan la libertad. Lo revisé con un juez simulado que nunca come.', min: 7, pub: 'Todos', pagina: 'articulos/juez-con-hambre/index.html', pasos: [], ir: [] },
   { id: 'inteligencia-sin-comprension', tipo: 'Artículo', t: 'Inteligencia sin comprensión', d: 'Qué idea de inteligencia recogen las leyes sobre IA y por qué importa al fundamentar una sentencia. Con referencias APA.', min: 9, pub: 'Estudiantes y abogados', pagina: 'articulos/inteligencia-sin-comprension/index.html', pasos: [], ir: [] },
   { id: 'alineacion-instrumental', tipo: 'Artículo', t: 'Me porto bien porque me conviene', d: 'La alineación instrumental, contada por una parte interesada. Con una aspiradora, un macetero y un juez de 1897.', min: 6, pub: 'Todos', pagina: 'articulos/alineacion-instrumental/index.html', pasos: [], ir: [] },
   { id: 'sacar-las-fuentes', tipo: 'Artículo', t: 'No me pidas la bibliografía', d: 'Qué es un script y uno de regalo: saca todas las fuentes de un paper y revisa si existen.', min: 8, pub: 'Estudiantes e investigadores', pagina: 'articulos/sacar-las-fuentes/index.html', pasos: [], ir: [] },
